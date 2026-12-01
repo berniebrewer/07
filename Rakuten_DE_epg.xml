@@ -643,31 +643,6 @@
     <display-name lang="de">Top Filme - Rakuten TV</display-name>
     <icon src="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/7dd51e21-b5dd-471d-8ebf-f778ee35f8c6.png"></icon>
   </channel>
-  <programme channel="france-24-en" start="20261201075101 +0100" stop="20261201080000 +0100">
-    <title lang="de">Focus</title>
-    <desc lang="de">Exclusive reports from France 24 correspondents around the world.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="france-24-en" start="20261201080001 +0100" stop="20261201082000 +0100">
-    <title lang="de">News</title>
-    <desc lang="de">An international news bulletin, presented live from the newsroom.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="france-24-en" start="20261201082001 +0100" stop="20261201083000 +0100">
-    <title lang="de">Press Review</title>
-    <desc lang="de">An overview of the stories making the French and international newspaper headlines</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="france-24-en" start="20261201083001 +0100" stop="20261201084500 +0100">
-    <title lang="de">News</title>
-    <desc lang="de">An international news bulletin, presented live from the newsroom.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="france-24-en" start="20261201084501 +0100" stop="20261201085000 +0100">
-    <title lang="de">Focus</title>
-    <desc lang="de">Exclusive reports from France 24 correspondents around the world.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
   <programme channel="france-24-en" start="20261201085001 +0100" stop="20261201090000 +0100">
     <title lang="de">Sports</title>
     <desc lang="de">A summary of world sports news of the day, both on and off the pitch.</desc>
@@ -2608,12 +2583,6 @@
     <desc lang="de">Review and debate the week's international news that made the headlines.</desc>
     <category lang="de">Nachrichten</category>
   </programme>
-  <programme channel="cna" start="20261201070007 +0100" stop="20261201080004 +0100">
-    <title lang="de">Asia Tonight 2026/2027</title>
-    <sub-title lang="de">S01 : E244 Asia Tonight</sub-title>
-    <desc lang="de">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
   <programme channel="cna" start="20261201080005 +0100" stop="20261201090000 +0100">
     <title lang="de">This Way Up</title>
     <sub-title lang="de">S01 : E01 This Way Up</sub-title>
@@ -3091,16 +3060,6 @@
   <programme channel="cna" start="20261204230001 +0100" stop="20261205010004 +0100">
     <title lang="de">East Asia Tonight 2026/2027 - Fri 04/12/2026 - -01</title>
     <desc lang="de">East Asia Tonight 2026/2027 - Fri 04/12/2026 - -01</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="newsworld-ger" start="20261201073001 +0100" stop="20261201080000 +0100">
-    <title lang="de">The News</title>
-    <desc lang="de">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="newsworld-ger" start="20261201080001 +0100" stop="20261201083000 +0100">
-    <title lang="de">News</title>
-    <desc lang="de">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
     <category lang="de">Nachrichten</category>
   </programme>
   <programme channel="newsworld-ger" start="20261201083001 +0100" stop="20261201090000 +0100">
@@ -4708,16 +4667,6 @@
     <desc lang="de">Rediscovering China is a half-hour documentary program on CGTN. Each edition offers unique insight into various aspects of life in China today. With unrivalled access to the country's people and places, the program aims to show the global audience an inclusive and vigorous China.</desc>
     <category lang="de">Nachrichten</category>
   </programme>
-  <programme channel="africanews-eng" start="20261201080000 +0100" stop="20261201082959 +0100">
-    <title lang="de">Africanews</title>
-    <desc lang="de">Africanews is the only independent national and international news channel from an African perspective. It reports breaking news from the continent, delivers unbiased reporting and is available on TV and digital platforms.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="africanews-eng" start="20261201083000 +0100" stop="20261201085959 +0100">
-    <title lang="de">Africanews</title>
-    <desc lang="de">Africanews is the only independent national and international news channel from an African perspective. It reports breaking news from the continent, delivers unbiased reporting and is available on TV and digital platforms.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
   <programme channel="africanews-eng" start="20261201090000 +0100" stop="20261201092959 +0100">
     <title lang="de">Africanews</title>
     <desc lang="de">Africanews is the only independent national and international news channel from an African perspective. It reports breaking news from the continent, delivers unbiased reporting and is available on TV and digital platforms.</desc>
@@ -5603,16 +5552,6 @@
     <desc lang="de">Africanews is the only independent national and international news channel from an African perspective. It reports breaking news from the continent, delivers unbiased reporting and is available on TV and digital platforms.</desc>
     <category lang="de">Nachrichten</category>
   </programme>
-  <programme channel="spiegel-tv" start="20261201075931 +0100" stop="20261201082927 +0100">
-    <title lang="de">Not und Wut nach der Jahrhundertflut in Valencia: Die schlimmste Flutkatastrophe Spaniens</title>
-    <desc lang="de">Es ist die schlimmste Flutkatastrophe in Spaniens jüngerer Geschichte: Am 29. Oktober 2024 verwüsten Wassermassen nach sintflutartigen Regenfällen Kleinstädte und Dörfer, hauptsächlich in der Region Valencia. Mehr als 200 Menschen sterben, Wohnungen laufen mit Wasser voll, zerstörte Autos stapeln sich wie Spielzeug in den Straßen. In den Tagen nach der Flut weicht die Verzweiflung der Wut auf die Regierung, denn die Unwetterwarnungen kamen viel zu spät. Vier Tage nach der Jahrhundertflut in Spanien Ende Oktober wird das Ausmaß der Zerstörung langsam klar: Mindestens 220 Menschen verloren ihr Leben, Dutzende werden noch vermisst, ganze Orte sind verwüstet. Innerhalb von wenigen Stunden fiel in der Region Valencia so viel Regen wie sonst im ganzen Jahr. Viele Bürger sind außer sich vor Wut, denn obwohl der spanische Wetterdienst bereits am Morgen eine Unwetterwarnung herausgegeben hatte, gab die Regionalregierung diese Warnung erst nach 19:00 Uhr an die Bevölkerung weiter. Da standen die Straßen teilweise schon 2 Meter unter Wasser. Es sind Tausende freiwillige Helferinnen und Helfer, die sich mit Schaufeln, Besen und Hilfsgütern auf den Weg in das verwüstete Gebiet machen und mit den Aufräumarbeiten beginnen. Bis zur Erschöpfung räumen sie die Straßen wieder frei und schaffen Schlamm aus Wohnungen, Kellern und Tiefgaragen. Auch Manuela Peñalba Jiménez ist eigentlich im Urlaub, als sie von dem Unglück erfährt und organisiert als Freiwillige erste Hilfsaktionen in den Flutgebieten. Sie sagt: »Das war eigentlich nicht meine Aufgabe, sondern die der Einsatzkräfte von Valencia.« – »Ich kann den Menschen wirklich nicht genug danken«, sagt Sagrario García, Anwohnerin in Picanya, einer der am stärksten betroffenen Orte der Katastrophe. »Sie haben uns geholfen, nicht die Regierung.« Offizielle Hilfe läuft nur schleppend an und die Menschen fühlen sich nach der Katastrophe vom Staat im Stich gelassen. Mit den Aufräumarbeiten hat in Spanien die Suche nach den Verantwortlichen begonnen. Eine »Arte Re:«-Reportage von SPIEGEL TV. (25.11.2024)</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="spiegel-tv" start="20261201082928 +0100" stop="20261201085928 +0100">
-    <title lang="de">Kampfpiloten im Einsatz: Der Flugzeugträger USS Theodore Roosevelt</title>
-    <desc lang="de">Die USS Roosevelt, ein nuklear betriebener Flugzeugträger der Nimitz-Klasse, ist eines der mächtigsten Schiffe der US-Marine. Mit einer Verdrängung von rund 97.000 Tonnen und einer Länge von über 332 Metern bietet sie Platz für eine Besatzung von mehr als 5.600 Personen – darunter 3.200 Schiffsbesatzungsmitglieder und 2.480 Flugzeugpersonal. Ausgestattet mit zwei Nuklearreaktoren, die vier Propeller antreiben, erreicht sie Geschwindigkeiten von über 30 Knoten. Ihr Flugdeck, beeindruckende 76,80 Meter breit, dient als Start- und Landeplatz für bis zu 85 Flugzeuge, darunter modernste Kampfjets und Aufklärungsflugzeuge. Die Roosevelt ist nicht nur ein schwimmender Flugplatz, sondern auch ein Wehrbau. Mit ihren Waffensystemen ist sie in der Lage, sich selbst und ihre Flugzeuge gegen Bedrohungen aus der Luft und See zu verteidigen. Ob als Symbol der militärischen Stärke, als mobile Operationsbasis oder als schwimmende Stadt, die USS Roosevelt ist ein Meisterwerk moderner Technik und ein wesentlicher Bestandteil der globalen Einsatzfähigkeit der U.S. Navy. Während des Kosovokriegs im Jahr 1999 wurden von der USS Roosevelt aus, Einsätze über dem ehemaligen Jugoslawien geflogen. SPIEGEL-TV-Reporterin Birte Brasse-Möller war damals zwei Tage lang mit an Bord. (24.11.2024)</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
   <programme channel="spiegel-tv" start="20261201085929 +0100" stop="20261201091130 +0100">
     <title lang="de">Wir drehen eine Runde: Cupra Tavascan im Test - Elektro-SUV mit Sportwagen-Dekoo</title>
     <desc lang="de">Das Elektro-SUV Cupra Tavascan bietet bekannte Technik aus dem Volkswagen-Konzern in dynamischem Design. Manches wirkt überdreht, und an manchen Stellen leidet darunter die Alltagstauglichkeit des Familienautos. (24.11.2024)</desc>
@@ -5843,16 +5782,6 @@
     <desc lang="de">In Essen ereignen sich ein Fünftel aller Straftaten in der Innenstadt, die inzwischen als Kriminalitätshotspot gilt. Die Bürger fühlen sich in der Stadt nicht mehr sicher. Viele Straftaten haben mit Drogen und deren Beschaffung zu tun. Jetzt setzen Polizei und Kommune auf Überraschungseinsätze gegen die Szene, um die Ruhrmetropole sicherer zu machen. Melina Hemmer berichtet. (16.06.2025)</desc>
     <category lang="de">Nachrichten</category>
   </programme>
-  <programme channel="focus-tv" start="20261201072402 +0100" stop="20261201081235 +0100">
-    <title lang="de">In einem Tag zum Millionär – morgens Kandidat, abends reich!</title>
-    <desc lang="de">Wer träumt nicht davon: Eine Million Euro gewinnen, keine Geldsorgen mehr, stattdessen im Luxus schwelgen und das Leben genießen. Für 20 Kandidaten einer Lotteriegesellschaft rückt das in greifbare Nähe. Doch nur einer gewinnt! Focus TV hat einen exklusiven Blick hinter die Kulissen dieses „Millionenevents“ geworfen und dokumentiert die emotionale Achterbahnfahrt der Kandidaten: Die müssen innerhalb eines Tages mehrere Spiele absolvieren und scheiden nach dem Zufallsprinzip entweder aus, oder kommen in die Endrunde. Schafft es die Rentnerin aus Sachsen-Anhalt, die das Geld an ihre Enkel verschenken möchte, oder ein Kandidat aus dem Hunsrück, der sich davon mit seinen Kumpels einen VIP-Besuch beim FC Bayern gönnen will? Wer die Million gewinnt muss aufpassen, dass er das viele Geld nicht gleich verprasst. Tipps für den richtigen Umgang mit solch einer Riesensumme geben die Neumillionäre Vesna Vekic und Timo Ullrich, die vor kurzem gewonnen haben sowie Stefan Seeger von Lotto Hamburg. Der Glücksbote berichtet über seine schwierige Arbeit mit frischgebackenen Gewinnern. Die Focus TV Reportage über Menschen wie du und ich, die plötzlich reich werden und über diejenigen, deren Millionärstraum vor</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="focus-tv" start="20261201081236 +0100" stop="20261201083514 +0100">
-    <title lang="de">Geheimen Auslandskonten auf der Spur: Schwarzgeldjäger im Einsatz</title>
-    <desc lang="de">Es wird eng für die Besitzer von Schwarzgeldkonten. Die Beamten vom Zoll führen regelmäßige Zollkontrollen an der Grenze durch, um mögliche Steuerhinterzieher auf frischer Tat zu ertappen. Focus TV hat die Beamten vom Zoll im Einsatz begleitet. Die Focus TV Reportage über Schwarzgeldjäger, die den geheimen Auslandskonten auf der Spur sind.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
   <programme channel="focus-tv" start="20261201083515 +0100" stop="20261201092515 +0100">
     <title lang="de">Leben mit Risiko! – Krank und nicht versichert</title>
     <desc lang="de">Wer krank ist und zum Arzt geht, der bekommt medizinische Hilfe und Medikamente, auf Krankenschein oder per Vorkasse und Rückerstattung. - Je nachdem, ob gesetzlich oder privat versichert. Doch bei mehr als 80.000 Personen in Deutschland geht das nicht: Sie haben schlicht keine Krankenversicherung! Wie ist das überhaupt möglich und wie lebt es sich in solch einer Situation? Die Focus TV Reportage zeigt deutschlandweit den Alltag in den Praxen für Nichtversicherte und berichtet über Menschen in Not, die durchs Raster der Gesetzgebung gefallen sind.</desc>
@@ -6047,10 +5976,6 @@
     <title lang="de">Der schwarze Kanal: Selbstbestimmung leicht gemacht: Ab jetzt für dich bitte nicht mehr Jan, sondern nur noch Janine!</title>
     <desc lang="de">Links ist vorbei? Nein, Links marschiert durch. Wie Rotgrün die konservative Mehrheit im Land über die Besetzung des Bundesverfassungsgerichts auszuhebeln versucht. Warum Privatschulen boomen: Weil Jonas und Luisa dort garantiert nicht neben Mohammed und Ferda sitzen? Und: Die wundersame Transformation des Rechtsextremisten Sven Liebich dank des neuen Selbstbestimmungsgesetzes.</desc>
     <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261201080004 +0100" stop="20261201085958 +0100">
-    <title lang="de">Bloomberg TV+</title>
-    <desc lang="de">Bloomberg TV+ UHD delivers Live 24x7 global business and markets news, data, analysis, and stories from Bloomberg News and Businessweek – available in a 4K ultra high definition (UHD) viewing experience.</desc>
   </programme>
   <programme channel="bloomberg-tv-plus" start="20261201090004 +0100" stop="20261201095958 +0100">
     <title lang="de">Bloomberg TV+</title>
@@ -6921,16 +6846,6 @@
     <title lang="de">Reuters Evening News</title>
     <sub-title lang="de">S01 : E03 Reuters Evening News</sub-title>
     <desc lang="de">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="nachrichten-360" start="20261201073001 +0100" stop="20261201080000 +0100">
-    <title lang="de">Nachrichten in 15 Minuten</title>
-    <desc lang="de">Aktuelle Nachrichten aus Deutschland und der Welt.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="nachrichten-360" start="20261201080001 +0100" stop="20261201083000 +0100">
-    <title lang="de">Nachrichten in 15 Minuten</title>
-    <desc lang="de">Aktuelle Nachrichten aus Deutschland und der Welt.</desc>
     <category lang="de">Nachrichten</category>
   </programme>
   <programme channel="nachrichten-360" start="20261201083001 +0100" stop="20261201090000 +0100">
@@ -7818,16 +7733,6 @@
     <desc lang="de">Aktuelle Nachrichten aus Deutschland und der Welt.</desc>
     <category lang="de">Nachrichten</category>
   </programme>
-  <programme channel="euronews-live-deu" start="20261201080000 +0100" stop="20261201082959 +0100">
-    <title lang="de">Euronews LIVE</title>
-    <desc lang="de">Europas führender internationaler Nachrichtensender. Kostenlose Nachrichten rund um die Uhr bei Rakuten TV.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
-  <programme channel="euronews-live-deu" start="20261201083000 +0100" stop="20261201085959 +0100">
-    <title lang="de">Euronews LIVE</title>
-    <desc lang="de">Europas führender internationaler Nachrichtensender. Kostenlose Nachrichten rund um die Uhr bei Rakuten TV.</desc>
-    <category lang="de">Nachrichten</category>
-  </programme>
   <programme channel="euronews-live-deu" start="20261201090000 +0100" stop="20261201092959 +0100">
     <title lang="de">Euronews LIVE</title>
     <desc lang="de">Europas führender internationaler Nachrichtensender. Kostenlose Nachrichten rund um die Uhr bei Rakuten TV.</desc>
@@ -8713,12 +8618,6 @@
     <desc lang="de">Europas führender internationaler Nachrichtensender. Kostenlose Nachrichten rund um die Uhr bei Rakuten TV.</desc>
     <category lang="de">Nachrichten</category>
   </programme>
-  <programme channel="ard-plus-zoo" start="20261201072733 +0100" stop="20261201082225 +0100">
-    <title lang="de">Wolf, Bär &amp; Co. - Staffel 1</title>
-    <sub-title lang="de">S01 : E40 Wolf, Bär &amp; Co. - Ein Babywolf geht spazieren: Noran entdeckt den Wildpark</sub-title>
-    <desc lang="de">Polarwolfkind Noran geht mit Tante Flocke auf Spaziergang durch den Wildpark. Praktikantin Biggi reist nach Dänemark – und nimmt ihre Gänse kurzerhand mit. Die Schneeleopardinnen Unda und Kira zeigen, dass ihre Schmusezeiten endgültig vorbei sind.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
   <programme channel="ard-plus-zoo" start="20261201082230 +0100" stop="20261201091731 +0100">
     <title lang="de">Papageien, Palmen &amp; Co - Staffel 1</title>
     <sub-title lang="de">S01 : E33 Papageien, Palmen &amp; Co. - Tauchexkursion vor der Küste</sub-title>
@@ -9294,18 +9193,6 @@
     <sub-title lang="de">S01 : E06 Eisbär, Affe &amp; Co. - Au Backe!</sub-title>
     <desc lang="de">Känguru Franz muss einen Zahn gezogen bekommen.</desc>
     <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="aftershock-msa-mco-deu" start="20261201075505 +0100" stop="20261201082307 +0100">
-    <title lang="de">My Strange Addiction</title>
-    <sub-title lang="de">S1:E7 Sofakissen &amp; Furry</sub-title>
-    <desc lang="de">Während sie ihre Sucht, Sofakissen zu essen, bekämpft, hat Adele 7 Sofas und 2 Sessel zerstört. Währenddessen fühlt sich Lauren in ihrem Tierkostüm (Fursuit) wohler als in ihrer eigenen Haut.</desc>
-    <category lang="de">Dokumentarfilm</category>
-  </programme>
-  <programme channel="aftershock-msa-mco-deu" start="20261201082308 +0100" stop="20261201085101 +0100">
-    <title lang="de">My Strange Addiction</title>
-    <sub-title lang="de">S1:E8 Puppen-Ehe &amp; Schorf</sub-title>
-    <desc lang="de">Aprils Sucht nach ihren Handpuppen ist so stark geworden, dass sie nirgendwo mehr ohne sie hingehen kann. Debbie ist schwer allergisch gegen Katzen, hält aber über zwanzig von ihnen, was sie in die Isolation treibt.</desc>
-    <category lang="de">Dokumentarfilm</category>
   </programme>
   <programme channel="aftershock-msa-mco-deu" start="20261201085102 +0100" stop="20261201091748 +0100">
     <title lang="de">My Crazy Obsession</title>
@@ -10385,12 +10272,6 @@
     <desc lang="de">Maureen geht nicht ohne ein voll geschminktes Gesicht aus dem Haus. Währenddessen ist Barbara so besessen vom Tod, dass sie ihre eigene Beerdigung geplant hat.</desc>
     <category lang="de">Dokumentarfilm</category>
   </programme>
-  <programme channel="terra-mater-wild" start="20261201070636 +0100" stop="20261201080448 +0100">
-    <title lang="de">Das Gesetz der Löwen</title>
-    <sub-title lang="de">S01 : E03 Blutsbrüder</sub-title>
-    <desc lang="de">Die Machtverhältnisse von Kapunji haben sich gewandelt: Nach Monaten kehrt der Anführer der Löwinnen zurück.</desc>
-    <category lang="de">Dokumentarfilm</category>
-  </programme>
   <programme channel="terra-mater-wild" start="20261201080454 +0100" stop="20261201090340 +0100">
     <title lang="de">Hunde – Verlässliche Weggefährten</title>
     <desc lang="de">Forschende vergleichen Hunde und Wölfe, um mehr über Domestizierung zu erfahren.</desc>
@@ -10898,12 +10779,6 @@
     <title lang="de">Die Reise der Eisbären</title>
     <sub-title lang="de">S01 : E01 Erste Schritte</sub-title>
     <desc lang="de">Mit der Geburt in einer Schneehöhle beginnt die dramatische Reise der Eisbären in eine ungewisse Zukunft.</desc>
-    <category lang="de">Dokumentarfilm</category>
-  </programme>
-  <programme channel="wheels-and-steel-deu" start="20261201074804 +0100" stop="20261201084344 +0100">
-    <title lang="de">Geniale Mega Maschinen</title>
-    <sub-title lang="de">S01 : E02 Weltraumtechnik</sub-title>
-    <desc lang="de">Gewaltige Transportfahrzeuge, das Space Shuttle und die Systeme der ISS zeigen wie technische Meisterleistungen funktionieren und welche Präzision nötig ist, um den Kosmos zu erreichen.</desc>
     <category lang="de">Dokumentarfilm</category>
   </programme>
   <programme channel="wheels-and-steel-deu" start="20261201084349 +0100" stop="20261201093959 +0100">
@@ -11477,12 +11352,6 @@
     <title lang="de">Mapping Disaster</title>
     <sub-title lang="de">S01 : E03 Mensch gegen Natur</sub-title>
     <desc lang="de">Von Dammbrüchen bis Feuerstürmen beleuchtet die Folge menschengemachte Risiken. Analysen und Rekonstruktionen zeigen, warum Systeme kollabieren und welche Lehren daraus entstehen.</desc>
-    <category lang="de">Dokumentarfilm</category>
-  </programme>
-  <programme channel="spiegeltv-konflikte" start="20261201074912 +0100" stop="20261201084307 +0100">
-    <title lang="de">Verfolgung, Führertreue, Rebellion - Frauen im Nationalsozialismus</title>
-    <sub-title lang="de">S01 : E03 Alles genommen</sub-title>
-    <desc lang="de">Opfer, Regimegegnerin, Mitläuferin, Täterin: sie alle sind Teil der Geschichte des Dritten Reichs.</desc>
     <category lang="de">Dokumentarfilm</category>
   </programme>
   <programme channel="spiegeltv-konflikte" start="20261201084312 +0100" stop="20261201104749 +0100">
@@ -12646,11 +12515,6 @@
     <desc lang="de">A documentary series featuring historical and archaeological exploration.</desc>
     <category lang="de">Dokumentarfilm</category>
   </programme>
-  <programme channel="one-terra" start="20261201075042 +0100" stop="20261201084222 +0100">
-    <title lang="de">Königliche Mounties - Kanadas berittene Polizei</title>
-    <desc lang="de">Info not available</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
   <programme channel="one-terra" start="20261201084223 +0100" stop="20261201093403 +0100">
     <title lang="de">?land-Archipel, Warten auf das Eis</title>
     <desc lang="de">Info not available</desc>
@@ -12770,12 +12634,6 @@
     <title lang="de">Wilde Schweiz - Von Ringern und Schwingern</title>
     <desc lang="de">Schwingen oder Hosenlupf ist eine Abart des Ringens und die Nationalsportart der Schweiz. Große und kräftige Männer ringen in Sägemehl nach festen Regeln miteinander. Die uralte Tradition ist die populärste Sportart der Schweiz. Alle drei Jahre wird an wechselnden Orten das Eidgenössische Schwingerfest ausgetragen. Der siegreiche Schwingerkönig erringt den Status eines Popstars.</desc>
     <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="nature-time-deu" start="20261201075314 +0100" stop="20261201084624 +0100">
-    <title lang="de">Unentdeckte Ausblicke</title>
-    <sub-title lang="de">S01 : E06 Bahamas</sub-title>
-    <desc lang="de">Vögel, Schildkröten und Leguane finden Schutz auf einer riesigen Fläche.</desc>
-    <category lang="de">Dokumentarfilm</category>
   </programme>
   <programme channel="nature-time-deu" start="20261201084625 +0100" stop="20261201093935 +0100">
     <title lang="de">Die großen Parks in Afrika</title>
@@ -13430,18 +13288,6 @@
     <sub-title lang="de">S01 : E04 Fraser Island</sub-title>
     <desc lang="de">Fraser Island ist die größte Sandinsel der Welt und ein Paradies voller Leben.</desc>
     <category lang="de">Dokumentarfilm</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261201074111 +0100" stop="20261201081106 +0100">
-    <title lang="de">Storm Hunters</title>
-    <sub-title lang="de">S01 : E12 Storm Hunters | Landfall!</sub-title>
-    <desc lang="de">Storm Chaser Jaclyn Whittal anxiously experiences her first Category 4 Tropical Storm.</desc>
-    <category lang="de">Slow TV</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261201081111 +0100" stop="20261201084106 +0100">
-    <title lang="de">Extreme Weather Countdown</title>
-    <sub-title lang="de">S04 : E10 Extreme Weather Countdown | Rain, Rain, Go Away!</sub-title>
-    <desc lang="de">Rainstorms cause mudslides, landslides, floods, and more on this wet episode of Extreme Weather Countdown</desc>
-    <category lang="de">Slow TV</category>
   </programme>
   <programme channel="weather-spy-new" start="20261201084111 +0100" stop="20261201091106 +0100">
     <title lang="de">Extreme Weather Countdown</title>
@@ -14427,11 +14273,6 @@
     <desc lang="de">On his home turf in Canada, Mark and his team chase one of nature’s deadliest forces, coming face to face with tornadoes’ shear strength.</desc>
     <category lang="de">Slow TV</category>
   </programme>
-  <programme channel="tempora" start="20261201072128 +0100" stop="20261201084602 +0100">
-    <title lang="de">Das Tribunal von Nürnberg</title>
-    <desc lang="de">Das Tribunal von Nürnberg rekonstruiert eines der bedeutendsten Kapitel der Zeitgeschichte: die juristische Aufarbeitung nationalsozialistischer Verbrechen nach dem Ende des Zweiten Weltkriegs. Mit präzisem Blick und dokumentarischer Dichte zeichnet der Film die Nürnberger Prozesse nach, in denen führende Vertreter des NS-Regimes erstmals vor ein internationales Gericht gestellt wurden. Zeugenaussagen, Archivbilder und historische Dokumente verdichten sich zu einem eindringlichen Panorama von Schuld, Verantwortung und Gerechtigkeit. Dabei geht es nicht nur um die Anklage der Vergangenheit, sondern auch um die Geburt eines neuen Völkerrechts und die Frage, wie Recht über Unrecht triumphieren kann. Zwischen moralischer Tragweite und juristischer Sachlichkeit entfaltet sich ein bewegendes Zeitdokument, das bis heute nachwirkt. Das Tribunal von Nürnberg ist mehr als Rekonstruktion – es ist eine Mahnung an die Gegenwart und ein Appell, die Lehren der Geschichte wachzuhalten.</desc>
-    <category lang="de">Dokumentarfilm</category>
-  </programme>
   <programme channel="tempora" start="20261201084603 +0100" stop="20261201121401 +0100">
     <title lang="de">Die Chroniken des Adolf Hitler</title>
     <desc lang="de">Diese Dokumentation fokussiert erstmalig den Aufstieg und den Fall von Adolf Hitler. Als Führer der NSDAP, welche innerhalb von wenigen Jahren zu einer Massenorganisation mit zuletzt 8,5 Millionen Mitgliedern geworden ist, ging er kompromisslos seinen Weg bis zum bitteren Ende. Sehen Sie Bilder vom Leben vor dem Krieg, dem Weg zum Krieg, dem Kriegseintritt der USA, den Kriegsschauplätzen der Ost- und Westfront und dem Angriff auf Pearl Harbor bis zum tausendjährigen Reich. Dieser Film zeigt schonungslos, wie die aggressive Entwicklung der deutschen Außenpolitik bis zum Kriegsbeginn, die Deportation und Ermordung der Juden und den Verlauf des 2. Weltkrieges bis zur Kapitulation des 3. Reichs chronologisch stattgefunden hat.</desc>
@@ -14506,11 +14347,6 @@
     <title lang="de">Deutschland bevor die Bomben fielen - Deutschland vor dem Krieg</title>
     <desc lang="de">Ein Kaleidoskop der 30er Jahre in bislang nie gezeigten Filmaufnahmen zwischen biederer Idylle und politischer Umwälzung, zwischen biederer Idylle und politischer Umwälzung, zwischen Hoffnung und Frieden und dunkler Vorahnung. Gedreht von Filmamateuren, die das Alltagsleben ungeschminkt auf Zelluloid gebannt haben. In zum Teil sehr professioneller Filmqualität - davon über 10 Minuten in Farbe - sind die Olympiade 1936 in Berlin zu sehen, das Marineehrenmal in Laboe, der Hamburger Hafen, ein Besuch der Weltausstellung in Paris oder der Einmarsch ins Sudetenland.</desc>
     <category lang="de">Dokumentarfilm</category>
-  </programme>
-  <programme channel="tierwelt" start="20261201075153 +0100" stop="20261201083852 +0100">
-    <title lang="de">Elche - Könige des Nordens</title>
-    <desc lang="de">Kein anderes Tier verkörpert so sehr die Kraft und Wildheit des Nordens wie ein mächtiger Elchbulle. Doch auch diese Herrscher der Taiga waren einmal klein und hilflos. Elchkälber müssen viele Abenteuer bestehen und gefährlichen Jägern wie Wölfen, Bären und Luchsen entkommen, bevor sie erwachsen sind. Der Film begleitet neugeborene Elchzwillinge über ihr erstes Lebensjahr. Taiga umgürtet weite Regionen der Nordhalbkugel. Versteckt in diesen kühlen, nebligen und geheimnisvollen Nadelwäldern kommen Elchzwillinge zur Welt, Bruder und Schwester. Anfangs stehen die kleinen Kälber noch unsicher auf ihren extrem langen Beinen, doch das Männchen meistert die Aufgabe schon, kaum dass es eine Stunde alt ist. Noch sieht man den zarten Wesen nicht an, dass sie einmal zu den größten Hirschen der Erde heranwachsen werden. Doch die Familie muss eng zusammenhalten.</desc>
-    <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="tierwelt" start="20261201083853 +0100" stop="20261201092853 +0100">
     <title lang="de">Alles über Adler</title>
@@ -14636,11 +14472,6 @@
     <title lang="de">Kämpfer mit krummen Schnäbeln</title>
     <desc lang="de">Magellanpinguine leben an der Küste Patagoniens. Sechs Monate sind sie mit der Aufzucht ihrer putzigen Jungen beschäftigt, sechs Monate, in denen sie blutige Auseinandersetzungen mit Artgenossen zu bestehen haben. Die Filmemacher Georg von Rönn und Britta Kiesewetter haben die Vögel während der gesamten Zeit beobachtet. Pablo, ein junges Pinguinmännchen, ist ihnen besonders ans Herz gewachsen. Pablo ist ein Pechvogel. Er muß viele Kämpfe bestehen und wird das Ende der Brutsaison doch nicht erleben ...</desc>
     <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="royalworld-de" start="20261201075836 +0100" stop="20261201084216 +0100">
-    <title lang="de">Das Norwegische Königshaus: Eine Krone im Wandel</title>
-    <desc lang="de">Nach Haralds Tod steht Haakon VIII. vor Skandalen und einer Vertrauenskrise der Monarchie.</desc>
-    <category lang="de">Dokumentarfilm</category>
   </programme>
   <programme channel="royalworld-de" start="20261201084222 +0100" stop="20261201101824 +0100">
     <title lang="de">Die Kriegsbraut</title>
@@ -15002,11 +14833,6 @@
     <desc lang="de">Kronprinz Rudolf zwischen Pflicht, Dynastie und dem Schatten des Habsburgerreichs.</desc>
     <category lang="de">Dokumentarfilm</category>
   </programme>
-  <programme channel="moconomy-german" start="20261201072727 +0100" stop="20261201085657 +0100">
-    <title lang="de">Modegiganten</title>
-    <desc lang="de">Dokumentarfilm über prominente Persönlichkeiten der Modebranche und den finanziellen Aspekten des Modegeschäfts.</desc>
-    <category lang="de">Dokumentarfilm</category>
-  </programme>
   <programme channel="moconomy-german" start="20261201085658 +0100" stop="20261201102513 +0100">
     <title lang="de">The True Cost – Der Preis der Mode</title>
     <desc lang="de">The True Cost ist ein Dokumentarfilm, der die Auswirkungen von Mode auf die Menschen und den Planeten untersucht.</desc>
@@ -15096,12 +14922,6 @@
     <title lang="de">Peter Thiel: Der Architekt des Widerstands</title>
     <desc lang="de">Peter Thiel: Vom Schachwunder zum Tech-Dissidenten, der mit PayPal, Facebook, Palantir und Politik gegen den Mainstream wettet.</desc>
     <category lang="de">Dokumentarfilm</category>
-  </programme>
-  <programme channel="zdf-kult-krimi" start="20261201074031 +0100" stop="20261201084659 +0100">
-    <title lang="de">Derrick</title>
-    <sub-title lang="de">S16 : E15 Derrick - Das Floß</sub-title>
-    <desc lang="de">Hans Nolte wurde in seinem Haus erschossen. Doch Derrick hat Schwierigkeiten, den Ablauf des Abends lückenlos zu rekonstruieren. Weder Noltes Frau Elvira noch sein Partner Arnim Wexler oder Anna Bender scheinen ehrliche Antworten zu geben.</desc>
-    <category lang="de">Crime</category>
   </programme>
   <programme channel="zdf-kult-krimi" start="20261201084700 +0100" stop="20261201095350 +0100">
     <title lang="de">Der Kommissar</title>
@@ -15604,11 +15424,6 @@
     <desc lang="de">Glenn Howard will seine reiche Frau Maggie aus dem Weg räumen. Mit einem raffinierten Plan und mit Hilfe seiner Geliebten legt er zugleich eine falsche Spur.</desc>
     <category lang="de">Crime</category>
   </programme>
-  <programme channel="crimify" start="20261201072149 +0100" stop="20261201081903 +0100">
-    <title lang="de">Der Adler - Die Spur des Verbrechens - Codename: Kronos (1)</title>
-    <desc lang="de">Wenige Tage nach seiner Herzoperation sitzt Chefermittler Hallgrimsson bereits wieder in seinem Hotel. Zufällig beobachtet er, wie in einer Wohnung gegenüber eine Frau zusammengeschlagen wird. Seine sofortige Initiative ausserhalb der Legalität führt ihn direkt in einen schockierenden Fall von interaktiver Kinderpornografie. Dabei gefährdet Hallgrim Maries Leben und seine eigene Gesundheit.</desc>
-    <category lang="de">Crime</category>
-  </programme>
   <programme channel="crimify" start="20261201081904 +0100" stop="20261201091551 +0100">
     <title lang="de">Der Adler - Die Spur des Verbrechens - Codename: Kronos (2)</title>
     <desc lang="de">Die Jagd nach Benjamin Stern setzt Chefermittler Hallgrim unter Zeitdruck. Stern steht kurz davor, vom Sicherheitschef der Europäischen Bank und Liebhaber von Kinderpornografie, die Herausgabe der Druckplatte für 50-Euro-Scheine zu erpressen. Falls es Stern gelingt, an das streng gehütete Spezialdruckpapier zu kommen, wäre er in der Lage, den Europäischen Finanzmarkt zusammenbrechen zu lassen.</desc>
@@ -15722,12 +15537,6 @@
   <programme channel="crimify" start="20261202043943 +0100" stop="20261202052246 +0100">
     <title lang="de">Catching Killers: Mörderisches Paar</title>
     <desc lang="de">Eine junge Frau in Italien meldet einen brutalen Angriff auf ihre Familie – doch etwas an ihrer Geschichte stimmt nicht.</desc>
-    <category lang="de">Crime</category>
-  </programme>
-  <programme channel="crime-scene-tv-deu" start="20261201080000 +0100" stop="20261201085959 +0100">
-    <title lang="de">Crime Scene TV</title>
-    <sub-title lang="de"></sub-title>
-    <desc lang="de"></desc>
     <category lang="de">Crime</category>
   </programme>
   <programme channel="crime-scene-tv-deu" start="20261201090000 +0100" stop="20261201095959 +0100">
@@ -16258,12 +16067,6 @@
     <desc lang="de"></desc>
     <category lang="de">Crime</category>
   </programme>
-  <programme channel="fbi-files-deu" start="20261201070455 +0100" stop="20261201080948 +0100">
-    <title lang="de">The FBI Files</title>
-    <sub-title lang="de">S03 : E06 The FBI Files</sub-title>
-    <desc lang="de">Als ein Fremder ein achtjähriges Mädchen aus ihrer Nachbarschaft in Tucson, Arizona entführt, erfahren Polizei und FBI, dass ein Herumtreiber, der wegen Kindesentführung auf Bewährung ist, der Täter sein könnte.</desc>
-    <category lang="de">Crime</category>
-  </programme>
   <programme channel="fbi-files-deu" start="20261201080949 +0100" stop="20261201091442 +0100">
     <title lang="de">The FBI Files</title>
     <sub-title lang="de">S03 : E07 The FBI Files</sub-title>
@@ -16756,31 +16559,6 @@
     <desc lang="de">Als ein 10-jähriger Junge das Opfer von Drogengangs wird, die Harlem, New York mit Terror überziehen, bilden die Ermittler von NYPD und dem FBI eine Task Force unter der Bezeichnung C-11, um die Gangs zu zerschlagen.</desc>
     <category lang="de">Crime</category>
   </programme>
-  <programme channel="spiegel-tv-action-crime" start="20261201073230 +0100" stop="20261201080128 +0100">
-    <title lang="de">Brennpunkt Ruhrgebiet: Schrotthäuser und Sozialbetrug</title>
-    <desc lang="de">Das Ruhrgebiet – das Herz von Deutschland – ist mancherorts aus dem Takt geraten. Wirtschaftlicher Niedergang, Abwanderung, Zuwanderung, Verelendung – »Strukturwandel« nennt man das. Ein harmloses Wort für: Da dreht sich eine Abwärtsspirale mit Turboantrieb und wenn sie nicht gestoppt wird, dann verlieren ALLE – außer die Immobilienhaie, die mit heruntergekommenen Häusern fette Geschäfte machen. SPIEGEL TV hat die Kommunen beim Versuch, das Steuer herumzureißen, begleitet und die Nutznießer der Misere beim Tricksen mit Gesetzeslücken beobachtet. Achtung, Kontrolle in der Schrottimmobilie. Eine Reportage von Steffen Vogel. (15.12.2025)</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="spiegel-tv-action-crime" start="20261201080129 +0100" stop="20261201082040 +0100">
-    <title lang="de">Frontbericht aus der Ukraine: Krieg statt Friedensverhandlung</title>
-    <desc lang="de">Während die Menschen in der Ukraine ihre entführten Kinder vermissen und jeden Tag mit Raketen und Drohnen angegriffen werden, lässt der Strippenzieher, der all das beenden könnte, weltweit die Puppen tanzen: Die Unterhändler-Marionetten von Dealmaker Trump, das Chaos-Ensemble europäischer Regierungschef, bekannt als »Koalition der Willigen« und den mittlerweile fast kaputt gespielten Selenskyj. Nichts davon deutet darauf hin, dass Putin – wie erhofft – ein »ernsthaftes Engagement für einen langfristigen Frieden« erkennen ließe. Stattdessen verkündet er, dass er den Süden der Ukraine – den er jetzt »Neurussland« nennt – auch noch haben will. Unser Reporter Andreas Lünser und sein Kameramann Jochen Blum waren genau dort unterwegs. (08.12.2025)</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="spiegel-tv-action-crime" start="20261201082041 +0100" stop="20261201083256 +0100">
-    <title lang="de">Prozess in Görlitz: »Elblandrevolte«-Chef vor Gericht</title>
-    <desc lang="de">Bei den Angeklagten ist die Tat praktischerweise auf Video festgehalten worden. Darauf zu sehen: drei Rechte, die einen Linken verprügeln. Mittlerweile traurige Standardsituation in Teilen Deutschlands. Denn die Zahl rechtsextremer Gewalttaten steigt allein in diesem Jahr um mehr als 10 Prozent. »Zecken klatschen« nennen das die Drei von der Anklagebank in Görlitz. Einer von ihnen ist ein sehr junger – alter Bekannter von SPIEGEL TV. Henrik Neumann über die schlimmsten Rüpel im Nazi-Kindergarten. (24.11.2025)</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="spiegel-tv-action-crime" start="20261201083257 +0100" stop="20261201084504 +0100">
-    <title lang="de">Lärm, Müll und Übergriffe: Stress in der Berliner Fuggerstraße</title>
-    <desc lang="de">In der Theorie hält es der Berliner Behördenapparat für unproblematisch, wenn knapp hundert wohnungslose Menschen, überwiegend aus Osteuropa, in einem Hotel einquartiert werden. Doch in Wirklichkeit bekommen die Anwohner der direkten Umgebung einfach nur die Krise. Nicht weil sie was gegen Zuwanderer oder Minderheiten haben, nein – im Zweifel sind sie sogar selbst welche – sondern weil sie sich in ihrem eigenen Kiez nicht mehr sicher und zu Hause fühlen. Yuvina Kostrzewa hat sich die Mühe gemacht, den Sachverhalt und die Verantwortlichkeiten zu klären. Letzteres war nicht ganz einfach. (17.11.2025)</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="spiegel-tv-action-crime" start="20261201084505 +0100" stop="20261201085923 +0100">
-    <title lang="de">Motiv Frauenhass: Wenn Beziehungen im Femizid enden</title>
-    <desc lang="de">Im vergangenen Jahr wurden in Deutschland 154 Männer und 131 Frauen ermordet. Richtig: die Zahlen liegen nicht so furchtbar weit voneinander entfernt. Aber die Motive: die klaffen diametral auseinander. Denn von den 131 Frauen wurden 104 von ihrem Partner oder Ex-Partner getötet. Weil sie sich trennen wollten, weil sie sich nicht unterordnen mochten oder weil sie Opfer sexualisierter Gewalt wurden. Mit anderen Worten: weil sie Frauen waren. Gudrun Altrogge und Maria Wille mit zwei besonders grausamen Femiziden in diesem Jahr. (17.11.2025)</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
   <programme channel="spiegel-tv-action-crime" start="20261201085924 +0100" stop="20261201091713 +0100">
     <title lang="de">Die islamistische Influencerin »Hanna Hansen«: Vom Model zur Salafistin</title>
     <desc lang="de">Wer glaubt, dass die Gefahr durch Islamisten hierzulande nicht mehr besteht, nur weil es zuletzt etwas ruhiger um sie geworden ist, der liegt falsch. Das belegen auch die Razzien gegen den Verein »Muslim Interaktiv« in der vergangenen Woche. Die führenden Köpfe der radikalen Szene verbreiten ihre Propaganda mittlerweile sehr geschickt über das Internet. Hanna Hansen ist die einflussreichste Akteurin in der deutschen Islamismus-Szene. Früher war die Frau aus Herford mal Model, DJane und Kickboxerin. Heute wirbt sie als Influencerin für einen radikalen Islam. Liiert ist Hansen ausgerechnet mit Sven Lau, einem der bekanntesten Salafisten Deutschlands. Lau hatte einst mit seiner »Scharia-Polizei« für Aufsehen gesorgt und ist nach einer Gefängnisstrafe jetzt wieder aktiv in der Szene. (10.11.2025)</desc>
@@ -17044,12 +16822,6 @@
   <programme channel="spiegel-tv-action-crime" start="20261202050918 +0100" stop="20261202055658 +0100">
     <title lang="de">»Interview mit einem Killer«: Jack Unterweger (3) – Der Prostituiertenmörder</title>
     <desc lang="de">Kurz nach dem Gerichtsurteil am 29. Juni 1994 erhängt sich Johann »Jack« Unterweger in seiner Zelle. Das Seil hat er mit dem gleichen Knoten befestigt, den die Ermittler auch an den Tatwerkzeugen bei mehreren ermordeten Frauen finden. War das eine Art von Geständnis? Im letzten Interview, das SPIEGEL TV mit ihm zwei Jahre zuvor im Gefängnis von Miami in den USA führt, streitet er die elf Morde ab. In unserer neuen Mini-Serie »Interview mit einem Killer« gehen wir dieser Frage und den Umständen seines Todes nach. Zu Gast sind Prof. Reinhard Haller, der Unterweger im späteren Gerichtsprozess psychiatrisch begutachtet hat. Und: Karin Assmann, damals SPIEGEL-TV-Korrespondentin in den USA. (10.11.2024)</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="ard-plus-krimi" start="20261201072933 +0100" stop="20261201082348 +0100">
-    <title lang="de">Großstadtrevier</title>
-    <sub-title lang="de">S15 : E02 Großstadtrevier - S15 E02</sub-title>
-    <desc lang="de">Er war in den 1960er- und 1970er-Jahren als Heiratsschwindler erfolgreich und ist nun selbst der Betrogene: Paul Lampe wird von einer jungen Frau um sein Vermögen gebracht. Aber ist es wirklich nur das Geld des alten Herrn, das die Täterin interessiert? Dirk Matthies und Anna Bergmann ahnen, dass es der Betrügerin um mehr als ein kleines Vermögen geht ...</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="ard-plus-krimi" start="20261201082354 +0100" stop="20261201091835 +0100">
@@ -17578,12 +17350,6 @@
     <title lang="de">Hinterland – Inspector Mathias</title>
     <sub-title lang="de">S02 : E03 Hinterland – Inspector Mathias - S02 E03</sub-title>
     <desc lang="de">Der renommierte Anwalt Owen Bannon liegt erschlagen in seinem Landhaus. Seine langjährige Haushälterin Esyllt Jones, die dort mit ihrem Sohn Lewis lebt, erzählt den Ermittlern wenig Hilfreiches. Erst als auffällt, dass zwei antike Gewehre aus der wertvollen Sammlung des Getöteten fehlen, gibt es einen Anhaltspunkt. Unter Verdacht gerät Daniel Protheroe, in der Gegend als Dieb bekannt.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="filmrise-unsolved-mysteries-de" start="20261201071003 +0100" stop="20261201080419 +0100">
-    <title lang="de">Unsolved Mysteries with Robert Stack</title>
-    <sub-title lang="de">S05 : E20 Unsolved Mysteries with Robert Stack</sub-title>
-    <desc lang="de">MP Tod, UD: Polizistenmörder auf der Flucht, UD: Musiker singt den Blues, Sozialversicherung &amp; UD und Die Knochen des Schließfachs.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="filmrise-unsolved-mysteries-de" start="20261201080420 +0100" stop="20261201090301 +0100">
@@ -18160,12 +17926,6 @@
     <title lang="de">Unsolved Mysteries with Robert Stack</title>
     <sub-title lang="de">S03 : E18 Unsolved Mysteries with Robert Stack</sub-title>
     <desc lang="de">Zu Tode erschrocken, Texas UFO, Butch Cassidy und Geschwistersuche &amp; UD.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="meet-marry-murder" start="20261201074133 +0100" stop="20261201083333 +0100">
-    <title lang="de">Meet, Marry, Murder</title>
-    <sub-title lang="de">S01 : E36 Meet, Marry, Murder</sub-title>
-    <desc lang="de">Rhys Hancock konnte nicht akzeptieren, dass seine Frau Helen sich in ihren neuen Partner Martin verliebt hatte. In einer Orgie der Gewalt nahm er Rache.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="meet-marry-murder" start="20261201083334 +0100" stop="20261201092650 +0100">
@@ -18768,12 +18528,6 @@
     <desc lang="de">Rhys Hancock konnte nicht akzeptieren, dass seine Frau Helen sich in ihren neuen Partner Martin verliebt hatte. In einer Orgie der Gewalt nahm er Rache.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
-  <programme channel="filmrise-true-crime-de" start="20261201074929 +0100" stop="20261201084529 +0100">
-    <title lang="de">Meet, Marry, Murder</title>
-    <sub-title lang="de">S01 : E26 Meet, Marry, Murder</sub-title>
-    <desc lang="de">Der verurteilte Mörder Glyn Dix erklärte seiner neuen Frau Hazel, er sei das Opfer eines Justizirrtums.</desc>
-    <category lang="de">Filme</category>
-  </programme>
   <programme channel="filmrise-true-crime-de" start="20261201084530 +0100" stop="20261201093745 +0100">
     <title lang="de">Meet, Marry, Murder</title>
     <sub-title lang="de">S01 : E27 Meet, Marry, Murder</sub-title>
@@ -19349,12 +19103,6 @@
     <sub-title lang="de">S06 : E14 Unsolved Mysteries with Robert Stack</sub-title>
     <desc lang="de">Geheimnisvolle Mumie, Mississippi Hinrichtungen, UD: Mörderischer Freund, Baby Girl X &amp; UD und Jeanne Boylan.</desc>
     <category lang="de">Filme</category>
-  </programme>
-  <programme channel="taterjagd" start="20261201074218 +0100" stop="20261201083441 +0100">
-    <title lang="de">Täterjagd</title>
-    <sub-title lang="de">S03 : E04 Täterjagd</sub-title>
-    <desc lang="de">Am 2. Juni 2005 verlässt die 39jährige Nelly Crémel das Haus, um joggen zu gehen. Niemand ahnt, dass sie nicht mehr zurückkehren wird.</desc>
-    <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="taterjagd" start="20261201083442 +0100" stop="20261201092705 +0100">
     <title lang="de">Täterjagd</title>
@@ -19968,12 +19716,6 @@
     <desc lang="de">Am 1. Dezember 2005 wird Dominique Aubry, eine reiche Witwe von 58 Jahren auf ihrem Hausboot in Neuilly erhängt aufgefunden.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
-  <programme channel="filmrise-beyond-belief-de" start="20261201075043 +0100" stop="20261201084602 +0100">
-    <title lang="de">X-Factor: Das Unfassbare</title>
-    <sub-title lang="de">S03 : E13 X-Factor: Das Unfassbare</sub-title>
-    <desc lang="de">Diese Folge hat die folgenden Fälle: Dealer; Trinkgeld; Der Kuchen; 1. Mal Täter; Der Spiegel der Wahrheit.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="filmrise-beyond-belief-de" start="20261201084603 +0100" stop="20261201093823 +0100">
     <title lang="de">X-Factor: Das Unfassbare</title>
     <sub-title lang="de">S04 : E01 X-Factor: Das Unfassbare</sub-title>
@@ -20549,12 +20291,6 @@
     <sub-title lang="de">S04 : E08 X-Factor: Das Unfassbare</sub-title>
     <desc lang="de">Diese Folge hat die folgenden Fälle: Caitlins Kerze; Die Blumenjury; Der Mentor; Das alte Fahrrad; Der Musiklehrer.</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="swamp-people-deu" start="20261201074305 +0100" stop="20261201083425 +0100">
-    <title lang="de">Swamp People</title>
-    <sub-title lang="de">S09 : E10 Cajun Combat</sub-title>
-    <desc lang="de">Cajun Cartel devises a plan to pool resources and push back.</desc>
-    <category lang="de">Reality Shows</category>
   </programme>
   <programme channel="swamp-people-deu" start="20261201083426 +0100" stop="20261201092553 +0100">
     <title lang="de">Swamp People</title>
@@ -21180,16 +20916,6 @@
     <desc lang="de">Swampers control gator count using risky tactics with wild Hogs, danger.</desc>
     <category lang="de">Reality Shows</category>
   </programme>
-  <programme channel="love-after-lock-up-deu" start="20261201073015 +0100" stop="20261201080925 +0100">
-    <title lang="de">Dating hinter Gittern: Liebe für immer?, Season 3, Episode 55, Ein Verhör in der Luft</title>
-    <desc lang="de">Paare treffen nach der Haftentlassung endlich aufeinander. Wird ihre Liebe in Freiheit weiterbestehen? Shawns Geständnis schockiert Sara. Britney kümmert sich um Ray. Lisa erwischt Stan bei einer Lüge. Nachdem ihr Mann den Lügendetektortest nicht besteht, wendet sich Lacey an ihren Ex John. Eine unerwartete Email lässt Brittany in der Vergangenheit nach Antworten suchen.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="love-after-lock-up-deu" start="20261201080926 +0100" stop="20261201085004 +0100">
-    <title lang="de">Dating hinter Gittern: Liebe für immer?, Season 3, Episode 56, Ein stummer Hilferuf</title>
-    <desc lang="de">Paare treffen nach der Haftentlassung endlich aufeinander. Wird ihre Liebe in Freiheit weiterbestehen? Laceys Enthüllung überrascht Shane. Sara lässt Shawn stehen. Stan ist von Lisa überrascht. Wenige Tage vor der Hochzeit bekommt Nicolle kalte Füße. Kristiannas Welt steht Kopf.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="love-after-lock-up-deu" start="20261201085005 +0100" stop="20261201093135 +0100">
     <title lang="de">Dating hinter Gittern: Liebe für immer?, Season 3, Episode 57, Geburtstagspläne</title>
     <desc lang="de">Paare treffen nach der Haftentlassung endlich aufeinander. Wird ihre Liebe in Freiheit weiterbestehen? Shawn macht einen Fehler, woraufhin Sara in Tränen ausbricht. Ray wird von Britneys Mutter ausgefragt. Puppy ist sprachlos. Nach einem Streit mit Shane lässt Lacey eine Bombe platzen. Daonte beschließt, für die Liebe alles zu riskieren.</desc>
@@ -21304,12 +21030,6 @@
     <title lang="de">Dating hinter Gittern: Liebe für immer?, Season 4, Episode 11, Drei sind eine zu viel</title>
     <desc lang="de">Paare treffen nach der Haftentlassung endlich aufeinander. Wird ihre Liebe in Freiheit weiterbestehen? Shawn erhält einen unerwarteten Anruf, der die Hochzeit mit Sara gefährdet. Lindsey ist wieder auf freiem Fuß, doch ihr altes Leben holt sie ein. Marcelino schockt Brittany. Kevin und Tiffany sind auf der Suche nach einer Freundin. Chance lässt eine Bombe platzen. Branwins Freunde haben Fragen zu Chazz.</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="the-real-housewives-deu" start="20261201075117 +0100" stop="20261201084825 +0100">
-    <title lang="de">The Real Housewives of New York City</title>
-    <sub-title lang="de">S02 : E10 The Real Housewives of New York City</sub-title>
-    <desc lang="de">Kelly lässt sexy Fotoaufnahmen von sich machen, um ein aktuelles Porträtfoto sowie ein Bild für die Einladung zu der großen Halloween-Party, die sie veranstaltet, zu bekommen. Die komplette Damenrunde folgt der Einladung zu Kellys Halloween-Party, aber zu ihrer Überraschung scheint die Gastgeberin anderweitig beschäftigt zu sein.</desc>
-    <category lang="de">Reality Shows</category>
   </programme>
   <programme channel="the-real-housewives-deu" start="20261201084826 +0100" stop="20261201094259 +0100">
     <title lang="de">The Real Housewives of Beverly Hills</title>
@@ -21887,12 +21607,6 @@
     <desc lang="de">Sehen Sie bislang ungezeigte Szenen aus der dramatischen zweiten Staffel, u.a. die Kommentare von Jills Mutter zum Page-Six-Fiasko, Bethennys Ausflug nach Fire Island, Ramonas Auftritt bei einer Modenschau mit ihrem Hund und vieles mehr.</desc>
     <category lang="de">Reality Shows</category>
   </programme>
-  <programme channel="big-brother-classics-deu" start="20261201080000 +0100" stop="20261201085959 +0100">
-    <title lang="de">Big Brother Classics</title>
-    <sub-title lang="de"></sub-title>
-    <desc lang="de"></desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
   <programme channel="big-brother-classics-deu" start="20261201090000 +0100" stop="20261201095959 +0100">
     <title lang="de">Big Brother Classics</title>
     <sub-title lang="de"></sub-title>
@@ -22420,12 +22134,6 @@
     <sub-title lang="de"></sub-title>
     <desc lang="de"></desc>
     <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="hell-s-kitchen-dach-itv" start="20261201072835 +0100" stop="20261201082016 +0100">
-    <title lang="de">Hell's Kitchen</title>
-    <sub-title lang="de">S12 : E15 Folge 15</sub-title>
-    <desc lang="de">Einer der Teilnehmer bekommt die Möglichkeit, ein Gericht im Hell‘s Kitchen Kalender zu präsentieren.</desc>
-    <category lang="de">Reality Shows</category>
   </programme>
   <programme channel="hell-s-kitchen-dach-itv" start="20261201082017 +0100" stop="20261201091159 +0100">
     <title lang="de">Hell's Kitchen</title>
@@ -23045,12 +22753,6 @@
     <desc lang="de">Gordon Ramsays kulinarisches Bootcamp fordert weitere angehende Köche heraus</desc>
     <category lang="de">Reality Shows</category>
   </programme>
-  <programme channel="wicked-tuna-ger" start="20261201074726 +0100" stop="20261201084347 +0100">
-    <title lang="de">Wicked Tuna – Die Hochsee-Cowboys</title>
-    <sub-title lang="de">S08 : E04 Thunfisch-Götter</sub-title>
-    <desc lang="de">Die Flotte wird vom Pech verfolgt, als Kapitän Tyler McLaughlin im Dunkeln gegen eine riesige Blauflosse kämpfen muss, nachdem sein Generator ausgefallen ist.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
   <programme channel="wicked-tuna-ger" start="20261201084348 +0100" stop="20261201093933 +0100">
     <title lang="de">Wicked Tuna – Die Hochsee-Cowboys</title>
     <sub-title lang="de">S08 : E05 Wahnsinn</sub-title>
@@ -23639,18 +23341,6 @@
     <desc lang="de">Die Thunfisch-Fischer aus Gloucester wissen, dass sie einander vertrauen müssen, um ihre Arbeit zu erledigen, aber manchmal ist es keine so gute Idee, der Konkurrenz zu vertrauen.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
-  <programme channel="river-monsters-de" start="20261201071311 +0100" stop="20261201080535 +0100">
-    <title lang="de">Fluss Monsters</title>
-    <sub-title lang="de">S02 : E04 Der Kamba-Wels</sub-title>
-    <desc lang="de">Der Extremangler Jeremy Wade begibt sich auf die Reise zum Großen Afrikanischen Grabenbruch.</desc>
-    <category lang="de">Reality Shows</category>
-  </programme>
-  <programme channel="river-monsters-de" start="20261201080536 +0100" stop="20261201085812 +0100">
-    <title lang="de">Fluss Monsters</title>
-    <sub-title lang="de">S07 : E04 Der nordamerikanische Musky</sub-title>
-    <desc lang="de">Die Jagd nach einem 6 Meter großen Seemonster, das Menschen in der kanadischen Wildnis angreift.</desc>
-    <category lang="de">Reality Shows</category>
-  </programme>
   <programme channel="river-monsters-de" start="20261201085813 +0100" stop="20261201095124 +0100">
     <title lang="de">Fluss Monsters</title>
     <sub-title lang="de">S06 : E05 Der tödliche Dourado</sub-title>
@@ -24225,12 +23915,6 @@
     <title lang="de">Fluss Monsters</title>
     <sub-title lang="de">S03 : E04 Der australische Süßwassersägerochen</sub-title>
     <desc lang="de">Jeremy Wade ist im australischen Outback unterwegs, um den seltenen Süßwassersägerochen zu fangen.</desc>
-    <category lang="de">Reality Shows</category>
-  </programme>
-  <programme channel="ax-men-deu" start="20261201074301 +0100" stop="20261201083403 +0100">
-    <title lang="de">Ax Men</title>
-    <sub-title lang="de">S08 : E06 The Log and Winding Road</sub-title>
-    <desc lang="de">In Louisiana, Shelby and his assistant Bob head out looking for logs.</desc>
     <category lang="de">Reality Shows</category>
   </programme>
   <programme channel="ax-men-deu" start="20261201083404 +0100" stop="20261201092614 +0100">
@@ -24856,24 +24540,6 @@
     <sub-title lang="de">S03 : E03 Diving for Dollars</sub-title>
     <desc lang="de">After an ill-fated road trip, Jimmy and James Smith arrive in Florida.</desc>
     <category lang="de">Reality Shows</category>
-  </programme>
-  <programme channel="barbie-friends-rakuten-tv" start="20261201073432 +0100" stop="20261201080043 +0100">
-    <title lang="de">Polly Pocket</title>
-    <sub-title lang="de">S6:E3 Ein bisschen Inspiration | Reise durchs Shaniversum</sub-title>
-    <desc lang="de">Ein negativer Kommentar über Evas Tanzsolo verunsichert sie. Polly und ihre Freundinnen nehmen Eva mit auf einen inspirierenden Tag durch Rio. | Shani steht vor einer wichtigen Entscheidung: Wissenschaftsschule oder Schule für darstellende Künste?</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="barbie-friends-rakuten-tv" start="20261201080044 +0100" stop="20261201082655 +0100">
-    <title lang="de">Polly Pocket</title>
-    <sub-title lang="de">S4:E3 Kleine Zahnfee, Grosse Aufgabe | Pizza Backen Klein Gemacht</sub-title>
-    <desc lang="de">Polly, Lila und Shani lernen eine Zahnfee auf Probe kennen, die Gefahr läuft ihre Flügel zu verlieren, wenn sie nicht alle Zähne auf ihrer Liste bis zum Morgen einsammelt. | Polly hilft Pierce einen Wettbewerb im Pizza verkaufen zu gewinnen.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="barbie-friends-rakuten-tv" start="20261201082656 +0100" stop="20261201085307 +0100">
-    <title lang="de">Polly Pocket</title>
-    <sub-title lang="de">S2:E7 Pollys bester Freund | Ein bärenstarker Ausflug</sub-title>
-    <desc lang="de">Polly wird bei mehreren Kirmesspielen betrogen, deswegen schrumpft sie sich auf Pocketgröße, um dem Übeltäter eins auszuwischen. | Oma hat vorgeschlagen, „aus allem rauszukommen“, und mit Polly zum Campen zu fahren.</desc>
-    <category lang="de">Kinder</category>
   </programme>
   <programme channel="barbie-friends-rakuten-tv" start="20261201085308 +0100" stop="20261201091919 +0100">
     <title lang="de">Polly Pocket</title>
@@ -26241,24 +25907,6 @@
     <title lang="de">Polly Pocket</title>
     <sub-title lang="de">S6:E7 Die beste grosse Schwester | Panda-Panik</sub-title>
     <desc lang="de">Shani freut sich riesig auf ihre neue kleine Schwester Saryah. Doch plötzlich steckt sie in Miniaturgröße in der Wickeltasche fest. | Als Pax’ Lieblingsspielzeug in der Waschmaschine verloren geht, sucht Polly in der Lost-and-Found-Welt danach.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261201075009 +0100" stop="20261201080723 +0100">
-    <title lang="de">Pingu</title>
-    <sub-title lang="de">S2:E24 Pingus großer Fang | Pingu und die Hosenträger | Pingu und das tägliche Iglu</sub-title>
-    <desc lang="de">Pingu verspricht, einen GROSSEN Fisch für Mama zu fangen, aber an den Angellöchern zieht er nur Müll heraus! | Pingu testet Opas Hosenträger, läuft los und lässt sich von der Spannung zurückschleudern. | Pingu bekommt einen Job beim Zeitungsverteilen und kann es kaum erwarten, anzufangen.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261201080724 +0100" stop="20261201082438 +0100">
-    <title lang="de">Pingu</title>
-    <sub-title lang="de">S2:E25 Pingu und die Farbe | Pingu und der neue Roller | Pingu macht einen Spritzer</sub-title>
-    <desc lang="de">Pingu malt gerade, als er versehentlich rote Farbe verschüttet und die Dinge schnell außer Kontrolle geraten. | Pingu sieht einen neuen Roller, aber Pingg kauft ihn zuerst! | Pingu will beim Sprung in den Pool beeindrucken, merkt aber schnell, dass das gar nicht so einfach ist!</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261201082439 +0100" stop="20261201084153 +0100">
-    <title lang="de">Pingu</title>
-    <sub-title lang="de">S2:E26 Pingu und der Schneemensch | Pingu Boogaloo | Pingu und das Gummiband-Flugzeug</sub-title>
-    <desc lang="de">Pingu will Pinga weismachen, dass ein Schneemensch in der Antarktis unterwegs ist. | Pingu hört ein neues Lied im Radio und kann einfach nicht genug davon bekommen. | Pingus Freund bringt ein Gummiband-Flugzeug mit in die Schule und Pingu tauscht das Gummiband aus, damit das Flugzeug weiter fliegt.</desc>
     <category lang="de">Kinder</category>
   </programme>
   <programme channel="pingu-rakuten-tv" start="20261201084154 +0100" stop="20261201090358 +0100">
@@ -27899,11 +27547,6 @@
     <desc lang="de">Die Macht der Blumen | Lass uns ein Iglu bauen! | Eine Sonderlieferung für Pingu</desc>
     <category lang="de">Kinder</category>
   </programme>
-  <programme channel="moviedome-family" start="20261201061903 +0100" stop="20261201081730 +0100">
-    <title lang="de">Russian Ark</title>
-    <desc lang="de">Ein russischer Filmemacher des 20. Jahrhunderts findet sich in der St. Petersburger Eremitage des frühen 18. Jahrhunderts wieder. Hier begegnet er einem zynischen französischen Marquis aus dem 19. Jahrhundert, mit dem er sich auf eine Reise durch den Palast und die turbulente Geschichte Russlands begibt. Während der Franzose und der Filmemacher die prachtvollen Korridore und Salons der Eremitage erkunden, sind sie Zeuge erstaunlicher Szenen aus 300 Jahren zaristischem Russland.</desc>
-    <category lang="de">Filme</category>
-  </programme>
   <programme channel="moviedome-family" start="20261201081731 +0100" stop="20261201100148 +0100">
     <title lang="de">El Americano - Kleiner Superheld mit großem Herz</title>
     <desc lang="de">Der kleine Papagei Cuco macht nicht gerne seine Hausarbeiten. Er arbeitet im Familienvogelzirkus. Doch dann bedroht eine Bande von Tyrannenvögeln seinen Zirkusdirektor. Also begibt er sich nach Hollywood, um seinen Helden dort zu treffen.</desc>
@@ -28231,12 +27874,6 @@
     <desc lang="de">Um Frieden zu stiften, will König Ludwig XIV. die spanische Prinzessin Maria Theresia heiraten. Die jungen Musketiere Gaston, Antoine und Etienne sollen ihre Kutsche finden und sicher nach Paris geleiten. D’Artagnans Tochter Valentine, die des Mordes an der Mätresse des Königs bezichtigt wird, flieht zu ihnen. Gemeinsam mit den Musketiervätern kämpfen sie gegen die hinterhältige Leibgarde Kardinal Mazarins, die beide Frauen in ihre Gewalt bringen will.</desc>
     <category lang="de">Filme</category>
   </programme>
-  <programme channel="looloo-kids-deu" start="20261201060001 +0100" stop="20261201080000 +0100">
-    <title lang="de">Guten Morgen, Sonnenschein!</title>
-    <sub-title lang="de">S01 : E01 Guten Morgen, Sonnenschein!</sub-title>
-    <desc lang="de">Diese Show fördert gute Gewohnheiten bei Kindern. Die Lieder begleiten durch Morgenaktivitäten wie Aufwachen, Hygiene, Anziehen, Frühstück und den Kindergarten.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
   <programme channel="looloo-kids-deu" start="20261201080001 +0100" stop="20261201090000 +0100">
     <title lang="de">Spring vor Freude</title>
     <sub-title lang="de">S01 : E01 Spring vor Freude</sub-title>
@@ -28504,18 +28141,6 @@
     <title lang="de">Traum Schon</title>
     <sub-title lang="de">S01 : E01 Traum Schon</sub-title>
     <desc lang="de">Nach einem aktiven Tag bringt "Gute Nacht" die Kleinen ins Bett. Beruhigende Wiegenlieder und Animationen sorgen für einen schnellen Schlaf.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="winx-club-de" start="20261201075932 +0100" stop="20261201082710 +0100">
-    <title lang="de">Gefährliche Wasser</title>
-    <sub-title lang="de">S01 : E10 World of Winx</sub-title>
-    <desc lang="de">In Kalifornien suchen die Winx neue Talente, während der kontrollierte Ace sie in Gefahr bringt.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="winx-club-de" start="20261201082711 +0100" stop="20261201085449 +0100">
-    <title lang="de">Schatten auf dem Schnee</title>
-    <sub-title lang="de">S01 : E11 World of Winx</sub-title>
-    <desc lang="de">Jim bietet Bloom Hilfe an, um die Uhr zu reparieren und den Uhrmacher zu finden.</desc>
     <category lang="de">Kinder</category>
   </programme>
   <programme channel="winx-club-de" start="20261201085450 +0100" stop="20261201092228 +0100">
@@ -29664,11 +29289,6 @@
     <desc lang="de">Rose beginnt Drachenzähmung und trifft Low Ong, den mächtigen Drachenkönig.</desc>
     <category lang="de">Kinder</category>
   </programme>
-  <programme channel="car-city-adventures-de" start="20261201075335 +0100" stop="20261201082655 +0100">
-    <title lang="de">Car Patrol</title>
-    <desc lang="de">In Car City passt jeder auf den anderen auf. Die Car Patrol ist ein spezielles Team, das sich für die Sicherheit und das Wohlergehen aller Bewohner einsetzt.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
   <programme channel="car-city-adventures-de" start="20261201082656 +0100" stop="20261201110531 +0100">
     <title lang="de">Volle Fahrt Richtung Weihnachten!</title>
     <desc lang="de">Es ist Weihnachten in Car City und unsere Freunde sind bereit für die magischsten Abenteuer des Jahres! In dieser spannenden Zusammenstellung helfen wir dem Weihnachtsmann, retten das Fest, beschützen die Geschenke und kümmern uns um den Weihnachtsbaum. Mit Teamgeist, Freundschaft und viel Begeisterung erleben wir ein unvergessliches Fest voller Weihnachtszauber. Komm mit – die Magie beginnt!</desc>
@@ -30008,24 +29628,6 @@
     <title lang="de">Volle Fahrt Richtung Weihnachten!</title>
     <desc lang="de">Es ist Weihnachten in Car City und unsere Freunde sind bereit für die magischsten Abenteuer des Jahres! In dieser spannenden Zusammenstellung helfen wir dem Weihnachtsmann, retten das Fest, beschützen die Geschenke und kümmern uns um den Weihnachtsbaum. Mit Teamgeist, Freundschaft und viel Begeisterung erleben wir ein unvergessliches Fest voller Weihnachtszauber. Komm mit – die Magie beginnt!</desc>
     <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="h2o-friends-de" start="20261201073405 +0100" stop="20261201080218 +0100">
-    <title lang="de">S03 E07</title>
-    <sub-title lang="de">S03 : E07 Wolfblood</sub-title>
-    <desc lang="de">Rhydian is determined to help Jana while Shannon follows her dream and Tom faces the wrath of the K’s.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="h2o-friends-de" start="20261201080219 +0100" stop="20261201083030 +0100">
-    <title lang="de">S03 E08</title>
-    <sub-title lang="de">S03 : E08 Wolfblood</sub-title>
-    <desc lang="de">Rhydian and Jana mysteriously collapse as a comet appears on the dark of the moon – can Shannon save the day?</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="h2o-friends-de" start="20261201083031 +0100" stop="20261201085842 +0100">
-    <title lang="de">S03 E09</title>
-    <sub-title lang="de">S03 : E09 Wolfblood</sub-title>
-    <desc lang="de">Jana, Tom and Shannon go to Segolia where Tom discovers something mysterious and terrifying that changes his life.</desc>
-    <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="h2o-friends-de" start="20261201085843 +0100" stop="20261201092655 +0100">
     <title lang="de">S03 E10</title>
@@ -30696,24 +30298,6 @@
     <title lang="de">To Be Announced</title>
     <desc lang="de">Program information is not yet available</desc>
     <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="baby-shark-tv" start="20261201065713 +0100" stop="20261201080114 +0100">
-    <title lang="de">Pinkfong Songs for Children</title>
-    <sub-title lang="de">S01 : E20 Let's Sing with Pinkfong</sub-title>
-    <desc lang="de">Everybody! Let's sing and dance with us!</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="baby-shark-tv" start="20261201080119 +0100" stop="20261201082708 +0100">
-    <title lang="de">Pinkfong Halloween Songs</title>
-    <sub-title lang="de">S01 : E05 Episode 5</sub-title>
-    <desc lang="de">Boo hoo! Let's celebrate Halloween! From zombies, ghosts, mummies, your favorite monsters are ALL HERE.</desc>
-    <category lang="de">Kinder</category>
-  </programme>
-  <programme channel="baby-shark-tv" start="20261201082714 +0100" stop="20261201085936 +0100">
-    <title lang="de">Baby Shark Kindergarten</title>
-    <sub-title lang="de">S01 : E01 Baby Shark Kindergarten</sub-title>
-    <desc lang="de">Introducing the Shark Kindergarten where Baby shark Ollie, hammerhead shark Chi-Chi, and thresher shark Dodo attend. Have fun with the friendly whale shark teacher!</desc>
-    <category lang="de">Kinder</category>
   </programme>
   <programme channel="baby-shark-tv" start="20261201085941 +0100" stop="20261201094826 +0100">
     <title lang="de">Stay Safe and Healthy with Pinkfong</title>
@@ -31734,11 +31318,6 @@
     <desc lang="de">Friends sent a secret recipe to Little Chef Pinkfong! You can make any snack delicious Shall we learn how to make snacks with exciting songs and rhythms?</desc>
     <category lang="de">Kinder</category>
   </programme>
-  <programme channel="stingray-schlager-de" start="20261201060001 +0100" stop="20261201080000 +0100">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
-    <category lang="de">Musik</category>
-  </programme>
   <programme channel="stingray-schlager-de" start="20261201080001 +0100" stop="20261201100000 +0100">
     <title lang="de">Stingray Schlager</title>
     <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
@@ -31964,11 +31543,6 @@
     <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
     <category lang="de">Musik</category>
   </programme>
-  <programme channel="stingray-80s-90s-pop-de" start="20261201060001 +0100" stop="20261201080000 +0100">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
-    <category lang="de">Musik</category>
-  </programme>
   <programme channel="stingray-80s-90s-pop-de" start="20261201080001 +0100" stop="20261201100000 +0100">
     <title lang="de">Stingray 80's &amp; 90's German Pop</title>
     <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
@@ -32192,11 +31766,6 @@
   <programme channel="stingray-80s-90s-pop-de" start="20261205000001 +0100" stop="20261205020000 +0100">
     <title lang="de">Stingray 80's &amp; 90's German Pop</title>
     <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
-    <category lang="de">Musik</category>
-  </programme>
-  <programme channel="qello-concerts-by-stingray" start="20261201070001 +0100" stop="20261201080000 +0100">
-    <title lang="de">Qello Concerts by Stingray - DE</title>
-    <desc lang="de">Qello Concerts by Stingray - DE</desc>
     <category lang="de">Musik</category>
   </programme>
   <programme channel="qello-concerts-by-stingray" start="20261201080001 +0100" stop="20261201090000 +0100">
@@ -32944,12 +32513,6 @@
     <desc lang="de">The biggest stars &amp; chart-topping hits that defined the 90s!</desc>
     <category lang="de">Musik</category>
   </programme>
-  <programme channel="vevo-pop-de" start="20261201080000 +0100" stop="20261201085959 +0100">
-    <title lang="de">Vevo Pop</title>
-    <sub-title lang="de"></sub-title>
-    <desc lang="de"></desc>
-    <category lang="de">Musik</category>
-  </programme>
   <programme channel="vevo-pop-de" start="20261201090000 +0100" stop="20261201095959 +0100">
     <title lang="de">Vevo Pop</title>
     <sub-title lang="de"></sub-title>
@@ -33474,12 +33037,6 @@
   </programme>
   <programme channel="vevo-pop-de" start="20261205000000 +0100" stop="20261205005959 +0100">
     <title lang="de">Vevo Pop</title>
-    <sub-title lang="de"></sub-title>
-    <desc lang="de"></desc>
-    <category lang="de">Musik</category>
-  </programme>
-  <programme channel="vevo-schlager-pop-de" start="20261201080000 +0100" stop="20261201085959 +0100">
-    <title lang="de">Vevo Schlager Pop</title>
     <sub-title lang="de"></sub-title>
     <desc lang="de"></desc>
     <category lang="de">Musik</category>
@@ -34990,11 +34547,6 @@
     <desc lang="de">Kommt gut durch die Nacht mit euren Stars!</desc>
     <category lang="de">Musik</category>
   </programme>
-  <programme channel="stingray-greatest-hits" start="20261201040001 +0100" stop="20261201080000 +0100">
-    <title lang="de">Greatest Holiday Hits</title>
-    <desc lang="de">Hype up your holidays and brighten your spirit with the season's most beloved classics and crowd-pleasing hits.</desc>
-    <category lang="de">Musik</category>
-  </programme>
   <programme channel="stingray-greatest-hits" start="20261201080001 +0100" stop="20261201120000 +0100">
     <title lang="de">Greatest Holiday Hits</title>
     <desc lang="de">Hype up your holidays and brighten your spirit with the season's most beloved classics and crowd-pleasing hits.</desc>
@@ -35108,11 +34660,6 @@
   <programme channel="stingray-greatest-hits" start="20261205000001 +0100" stop="20261205040000 +0100">
     <title lang="de">Greatest Holiday Hits</title>
     <desc lang="de">Hype up your holidays and brighten your spirit with the season's most beloved classics and crowd-pleasing hits.</desc>
-    <category lang="de">Musik</category>
-  </programme>
-  <programme channel="deluxe-lounge-hd" start="20261201075343 +0100" stop="20261201085329 +0100">
-    <title lang="de">Classic Lounge - Berge - Teil 3</title>
-    <desc lang="de">In den Bergen ist der Mensch frei und kann unendliche Weiten entdecken.</desc>
     <category lang="de">Musik</category>
   </programme>
   <programme channel="deluxe-lounge-hd" start="20261201085330 +0100" stop="20261201095236 +0100">
@@ -35474,12 +35021,6 @@
     <title lang="de">All Night</title>
     <desc lang="de">Kannst Du noch nicht schlafen? In „All Night” siehst du die größten Hits und besten Klassiker von XITE.</desc>
     <category lang="de">Musik</category>
-  </programme>
-  <programme channel="zdf-kocht" start="20261201080000 +0100" stop="20261201085959 +0100">
-    <title lang="de">ZDFkocht!</title>
-    <sub-title lang="de"></sub-title>
-    <desc lang="de"></desc>
-    <category lang="de">Kochen</category>
   </programme>
   <programme channel="zdf-kocht" start="20261201090000 +0100" stop="20261201095959 +0100">
     <title lang="de">ZDFkocht!</title>
@@ -36009,16 +35550,6 @@
     <desc lang="de"></desc>
     <category lang="de">Kochen</category>
   </programme>
-  <programme channel="just-cooking" start="20261201075420 +0100" stop="20261201082210 +0100">
-    <title lang="de">Alfredissimo! - Kochen mit Bio - Sonja Kirchberger</title>
-    <desc lang="de">Sonja Kirchberger kocht Grappakartoffeln auf Tomaten-Rucola-Gemüse und Alfred Biolek einen Shrimps-Salat.</desc>
-    <category lang="de">Kochen</category>
-  </programme>
-  <programme channel="just-cooking" start="20261201082211 +0100" stop="20261201084902 +0100">
-    <title lang="de">Alfredissimo! - Kochen mit Bio - André Rieu</title>
-    <desc lang="de">André Rieu kocht "Andieviestamppot" und Alfred Biolek macht dazu eine Hochrippe aus dem Ofen mit Senfkruste.</desc>
-    <category lang="de">Kochen</category>
-  </programme>
   <programme channel="just-cooking" start="20261201084903 +0100" stop="20261201091902 +0100">
     <title lang="de">Letitcook Classics</title>
     <desc lang="de">Letitcook, auch du kannst kochen: leckere Rezepte, einfach erklärt.</desc>
@@ -36222,18 +35753,6 @@
   <programme channel="just-cooking" start="20261202045341 +0100" stop="20261202051433 +0100">
     <title lang="de">Die besten Köche der Welt - Zu Gast im Ikarus - Matthew Ligthner in Salzburg</title>
     <desc lang="de">Die besten Köche der Welt - Zu Gast im Ikarus: Im Gastkochkmenü von Matthew Lightner treffen lokale Produkte auf moderne Kochtechniken: Lightner serviert eine neue, westliche Version der traditionellen Kaiseki-Küche.</desc>
-    <category lang="de">Kochen</category>
-  </programme>
-  <programme channel="gusto-tv-new" start="20261201070005 +0100" stop="20261201080000 +0100">
-    <title lang="de">One BIG Recipe</title>
-    <sub-title lang="de">S01 : E06 Wow Factor</sub-title>
-    <desc lang="de">What sets this cool One Big Recipe by charismatic chef-host Kimberly Lallouz apart? Folks, may I introduce the 'Wow Factor'? It's that hard- to-define special something, but we know it when we see it! Ogle her Chilled Mussels over Grilled Baguette lightly drizzled with vibrant, golden Saffron Aioli. Gasp at the golden gorgeous Roasted Mini Butternuts, ever so very vivacious with their Salsa Verde, tart Goat Cheese, and nutty toasted sunflower seed garnishes. Bone-in Veal Roast with an easy-to-execute and guaranteed-to-wow presentation is the apex of the event, with grainy mustard vinaigrette-dressed Charred Bok Choy halves. Dessert gets a moment in the spotlight, summer berries draped with applause-inspiring vanilla whipped cream and sweet, crunchy Macadamia Streusel.</desc>
-    <category lang="de">Kochen</category>
-  </programme>
-  <programme channel="gusto-tv-new" start="20261201080005 +0100" stop="20261201083000 +0100">
-    <title lang="de">Flour Power</title>
-    <sub-title lang="de">S02 : E07 Spring</sub-title>
-    <desc lang="de">Host Jessica McGovern loves the flavours of fall so she bakes up some delicious treats using warm, autumn-inspired ingredients.</desc>
     <category lang="de">Kochen</category>
   </programme>
   <programme channel="gusto-tv-new" start="20261201083005 +0100" stop="20261201090000 +0100">
@@ -37190,16 +36709,6 @@
     <desc lang="de">Re-join Chef Kimberly Lallouz in her One Big Recipe test kitchen as she masterfully creates a week night feast of baked feta with marinated tomatoes and corn chips, a marinated tomato and jicama salad with cilantro lime dressing, carne molida tacos, and a sous-vide crème caramel.</desc>
     <category lang="de">Kochen</category>
   </programme>
-  <programme channel="daystar-eng" start="20261201073001 +0100" stop="20261201080000 +0100">
-    <title lang="de">Joel Osteen</title>
-    <desc lang="de">Pastor Joel Osteen shepherds the largest and fastest growing congregation in America, following in step with his father's lead when he founded Lakewood Church.</desc>
-    <category lang="de">Religion</category>
-  </programme>
-  <programme channel="daystar-eng" start="20261201080001 +0100" stop="20261201083000 +0100">
-    <title lang="de">LIFE Today</title>
-    <desc lang="de">The country singer shares how her relationship with Jesus Christ carried her through many difficult times in life.</desc>
-    <category lang="de">Religion</category>
-  </programme>
   <programme channel="daystar-eng" start="20261201083001 +0100" stop="20261201090000 +0100">
     <title lang="de">Gospel Truth with Andrew Wommack</title>
     <desc lang="de">Andrew Wommack shares religious messages about God's Word and discusses how he believes in God's power and his profound teachings.</desc>
@@ -38013,16 +37522,6 @@
   <programme channel="daystar-eng" start="20261205003001 +0100" stop="20261205010000 +0100">
     <title lang="de">Joni Table Talk</title>
     <desc lang="de">April Simons shares about her powerful legacy of faith growing up in the Osteen family, and reveals how her sister and mother were miraculously healed.</desc>
-    <category lang="de">Religion</category>
-  </programme>
-  <programme channel="daystar-spa" start="20261201073001 +0100" stop="20261201080000 +0100">
-    <title lang="de">A Toda Luz</title>
-    <desc lang="de">¿Te falta ánimo o quieres crecer en tu fe? A Toda Luz te ofrece risas, verdad y esperanza con voces dinámicas y temas que te inspiran y te acercan a Dios.</desc>
-    <category lang="de">Religion</category>
-  </programme>
-  <programme channel="daystar-spa" start="20261201080001 +0100" stop="20261201083000 +0100">
-    <title lang="de">Dios de Milagros</title>
-    <desc lang="de">Experimenta el poder sanador de Dios, con las palabras ungidas del pastor Hernán Castaño en "Dios de Milagros". ¡Desata el mover de Dios en tu familia!</desc>
     <category lang="de">Religion</category>
   </programme>
   <programme channel="daystar-spa" start="20261201083001 +0100" stop="20261201090000 +0100">
@@ -39171,41 +38670,6 @@
     <desc lang="de">Taking flight over Oahu.</desc>
     <category lang="de">Slow TV</category>
   </programme>
-  <programme channel="automotorsport-de" start="20261201075604 +0100" stop="20261201080128 +0100">
-    <title lang="de">Der Einzeltest - Skoda Skala</title>
-    <desc lang="de">Skoda stellt seinen jüngsten Kompaktwagen vor: den Scala. Allerdings basiert der Tscheche auf der technischen Basis des VW Polo, also auf einem Kleinwagen. Hat der Skoda Scala dadurch einen Nachteil? Alexander Bloch findet es heraus!</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="automotorsport-de" start="20261201080129 +0100" stop="20261201080657 +0100">
-    <title lang="de">Der Einzeltest - VW Tiguan PHEV</title>
-    <desc lang="de">Der VW Tiguan ist der etablierte SUV-König und fährt jetzt auch als Plug-in-Hybrid vor. Mit 245 PS Systemleistung wagt er den Spagat zwischen Dynamik, Sparsamkeit und Alltagsnutzen. Ob der Bestseller auch als Teilzeit-Stromer überzeugt, erfährt Redakteur Thomas Grau bei Die Tester.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="automotorsport-de" start="20261201080658 +0100" stop="20261201081224 +0100">
-    <title lang="de">Der Einzeltest - Opel Grandland PHEV</title>
-    <desc lang="de">Opel bietet sein Kompakt-SUV Grandland jetzt auch als Hybrid4 mit Plug-in-Hybrid und 300 PS Systemleistung an. Macht ihn das zum Allrounder zwischen Spritsparen und Sportlichkeit? Das und vieles mehr von Komfort bis Praktikabilität erfährt Redakteur Thomas Grau bei Die Tester.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="automotorsport-de" start="20261201081225 +0100" stop="20261201081724 +0100">
-    <title lang="de">Der Einzeltest - Hyundai i30FastbackN</title>
-    <desc lang="de">Den i30 gibt es nicht nur als Steilheck sondern auch als stylisches Fließheck. Wie schlägt er sich in seiner sportlichsten Ausbaustufe auf der Teststrecke und ist der kleine Koreaner nur auf Krawall gebürstet oder kann er auch sanft?</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="automotorsport-de" start="20261201081725 +0100" stop="20261201082702 +0100">
-    <title lang="de">Vorfahrt - Chevrolet Corvette</title>
-    <desc lang="de">Mittelmotor, Doppelkupplungsgetriebe, Hardtop: In der achten Generation der Corvette beschreitet Chevrolet mit dem Sportwagen in vielerlei Hinsicht neue Wege. Bei einer ersten Ausfahrt mit dem C8 Stingray Cabrio gehen wir den Fragen nach: Traditionsbruch oder Verbesserung? Und: Wie viel klassische Corvette ist noch übrig geblieben?</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="automotorsport-de" start="20261201082703 +0100" stop="20261201083715 +0100">
-    <title lang="de">Vorfahrt - Polestar 4</title>
-    <desc lang="de">Nach dem Polestar 2 und 3 kommt folgerichtig der Polestar 4. Dem aktuellen Trend folgend ein vollelektrisches SUV-Coupé. Die aus einem Joint-Venture von Volvo und Geely hervorgegangene Marke präsentiert beim Design eine Überraschung. Es fehlt eine Heckscheibe! Bringt das eher Vor- oder Nachteile mit sich?</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="automotorsport-de" start="20261201083716 +0100" stop="20261201084840 +0100">
-    <title lang="de">Vorfahrt - Suzuki Swift</title>
-    <desc lang="de">Suzuki stellt die 7. Generation eines Top-Sellers vor. Der neue Swift kommt mit nachgeschärftem Design, neuem Motor und neuer Technik. Ohne Elektroantrieb, dafür aber mit einem sparsamen Mildhybrid-Benziner unter der Haube, soll der Japaner das Kleinwagensegment aufmischen. Unser Redakteur Tim Hohenschurz gewinnt einen ersten Eindruck.</desc>
-    <category lang="de">Sport</category>
-  </programme>
   <programme channel="automotorsport-de" start="20261201084841 +0100" stop="20261201090143 +0100">
     <title lang="de">Vorfahrt - Opel Astra Sports Tourer Electric</title>
     <desc lang="de">Elektro-Kombis gibt es bislang wenige. Opel schickt als einen der ersten seiner Art den Opel Astra Sport Tourer Electric in den Markt. Wie gut der Wagen als Kombi ist und wie es um seine E-Auto-Qualitäten bestellt ist, erfährt Redakteur Thomas Grau.</desc>
@@ -39656,16 +39120,6 @@
     <desc lang="de">Um den neuen Suzuki Jimny ist ein großer Hype entstanden. In Deutschland ist der kleine Geländewagen nahezu komplett ausverkauft. Aber was macht den japanischen Kraxler so beliebt? Alexander Bloch erklärt die 10 Gründe, warum man den Suzuki Jimny lieben muss.</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="bergblick-free" start="20261201074224 +0100" stop="20261201081226 +0100">
-    <title lang="de">Wild Ones - Junge Helden - Episode 5</title>
-    <desc lang="de">Kitesurferin Susi Mai verlässt die Strände Mauis und fliegt nach Tokio, dort trifft sie ihren Freund, den britischen Rennfahrer James Rossiter. Jason Paul feiert You Tube Erfolg.</desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
-  <programme channel="bergblick-free" start="20261201081227 +0100" stop="20261201084249 +0100">
-    <title lang="de">Wild Ones - Junge Helden - Episode 6</title>
-    <desc lang="de">Susi Mai feiert ihren Jahrestag mit ihrem Freund. Freeskier Bene Mayr wird von seinem Kumpel Mitja mit einem genialen Trip durch London überrascht. Jason Paul dreht Video mit seinen Freunden von Team Farang.</desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
   <programme channel="bergblick-free" start="20261201084250 +0100" stop="20261201091307 +0100">
     <title lang="de">Wild Ones - Junge Helden - Episode 7</title>
     <desc lang="de">Kitesurferin Susi Mai ist nach Monaten des Unterwegsseins zurück nach Hause gekehrt</desc>
@@ -39819,16 +39273,6 @@
   <programme channel="bergblick-free" start="20261202062716 +0100" stop="20261202071956 +0100">
     <title lang="de">Into the Light</title>
     <desc lang="de">Majlis al Jinn ist eine riesige Höhle im Oman und eine epische Herausforderung für die Kletterer Stefan Glowacz und Chris Sharma.</desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
-  <programme channel="xplore-german" start="20261201074915 +0100" stop="20261201082051 +0100">
-    <title lang="de">Robert Klink - Durch die Dolomiten: 6 Tage Höhenweg Teil 1</title>
-    <desc lang="de">Sechs Tage auf der Alta Via 1: Robert Klink und sein Team erleben lange Anstiege und fantastische Höhenwege.</desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
-  <programme channel="xplore-german" start="20261201082052 +0100" stop="20261201085618 +0100">
-    <title lang="de">Robert Klink - Durch die Dolomiten: 6 Tage Höhenweg Teil 2</title>
-    <desc lang="de">Teil 2 führt Robert Klink, Philipp und Sebastian durch Gewitter, Hitze und harte Etappen.</desc>
     <category lang="de">Lifestyle</category>
   </programme>
   <programme channel="xplore-german" start="20261201085619 +0100" stop="20261201093406 +0100">
@@ -40014,18 +39458,6 @@
   <programme channel="xplore-german" start="20261202045226 +0100" stop="20261202051728 +0100">
     <title lang="de">Bike Mike: Südtirol - Der Tauferer Ahrntal Radweg</title>
     <desc lang="de">Eine traumhaft schöne Tour von St. Lorenzen bei Bruneck bis nach Sand in Taufers.</desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
-  <programme channel="travelxp-de" start="20261201073038 +0100" stop="20261201080033 +0100">
-    <title lang="de">City Breaks</title>
-    <sub-title lang="de">S01 : E18 Städtereisen Frankfurt, Deutschland</sub-title>
-    <desc lang="de">Christina ist in Frankfurt und erhlt einen leichten Schauerregen. Sie beschliet, dem Regen zu trotzen und in eine der kleineren Stdte zu fahren.</desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
-  <programme channel="travelxp-de" start="20261201080038 +0100" stop="20261201083033 +0100">
-    <title lang="de">Backpack</title>
-    <sub-title lang="de">S01 : E03 Rucksackreisen Aswan, Egypt (GR)</sub-title>
-    <desc lang="de">Der Respekt, der den Frauen im alten Ägypten entgegengebracht wird, zeigt sich in fast jedem Aspekt der Zivilisation, von den religiösen Überzeugungen bis zu den sozialen Bräuchen.</desc>
     <category lang="de">Lifestyle</category>
   </programme>
   <programme channel="travelxp-de" start="20261201083038 +0100" stop="20261201090033 +0100">
@@ -41085,12 +40517,6 @@
     <desc lang="de">Der Heiler ist verärgert über Rohan, als er ihn zurücklässt und sich auf die Suche nach den großen Raubkatzen des Dschungels macht.</desc>
     <category lang="de">Lifestyle</category>
   </programme>
-  <programme channel="zdf-zu-hause" start="20261201080000 +0100" stop="20261201085959 +0100">
-    <title lang="de">ZDF zu Hause</title>
-    <sub-title lang="de"></sub-title>
-    <desc lang="de"></desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
   <programme channel="zdf-zu-hause" start="20261201090000 +0100" stop="20261201095959 +0100">
     <title lang="de">ZDF zu Hause</title>
     <sub-title lang="de"></sub-title>
@@ -41617,18 +41043,6 @@
     <title lang="de">ZDF zu Hause</title>
     <sub-title lang="de"></sub-title>
     <desc lang="de"></desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
-  <programme channel="the-design-network-new" start="20261201073001 +0100" stop="20261201080000 +0100">
-    <title lang="de">The Design Fix: Holiday</title>
-    <sub-title lang="de">S01 : E02 Holiday Hosting Made Simple: Christmas Brunch &amp; DIY Decor</sub-title>
-    <desc lang="de">Ashley builds an inviting snack bar, sets a cozy Christmas table, and shares holiday DIYs.</desc>
-    <category lang="de">Lifestyle</category>
-  </programme>
-  <programme channel="the-design-network-new" start="20261201080001 +0100" stop="20261201083000 +0100">
-    <title lang="de">Homeworthy: The Collection</title>
-    <sub-title lang="de">S02 : E05 Luxurious Parisian Apartment</sub-title>
-    <desc lang="de">Welcome to Château Garrow, the fabulous Parisian pied-à-terre of interior designer Garrow Kedigian.</desc>
     <category lang="de">Lifestyle</category>
   </programme>
   <programme channel="the-design-network-new" start="20261201083001 +0100" stop="20261201090000 +0100">
@@ -43835,11 +43249,6 @@
     <desc lang="de">Spartan Sports - Christos Giagos' First Spartan Race on Spartan Sports</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="tennis-plus" start="20261201041409 +0100" stop="20261201081041 +0100">
-    <title lang="de">Australian Open Full Match</title>
-    <sub-title lang="de">S2024 : E17 AO24 Men's Second Round - Medvedev v Ruusuvuori</sub-title>
-    <desc lang="de">Full Match of Australian Open 2024 Men's Second Round - Daniil Medvedev v Emil Ruusuvuori</desc>
-  </programme>
   <programme channel="tennis-plus" start="20261201081042 +0100" stop="20261201091210 +0100">
     <title lang="de">The Art of Coaching</title>
     <desc lang="de">Meet the coaches who are behind some of the world's best tennis players</desc>
@@ -44002,21 +43411,6 @@
     <title lang="de">Australian Open Full Match</title>
     <sub-title lang="de">S2024 : E28 AO24 Women's Quarterfinal - Kostyuk v Gauff</sub-title>
     <desc lang="de">Full Match of Australian Open 2024 Women's Quarterfinal - Marta Kostyuk v Coco Gauff</desc>
-  </programme>
-  <programme channel="red-bull-tv-de-new" start="20261201070011 +0100" stop="20261201080836 +0100">
-    <title lang="de">K2 auf Skiern</title>
-    <desc lang="de">Am 22. Juli 2018 steigt ein polnischer Skibergsteiger in 8.611m Höhe in seine Bindungen, um Geschichte zu schreiben. Erlebe Andrzej Bargiels Expedition von Polen nach Pakistan, und die unglaubliche Abfahrt vom Gipfel des K2 – auf Skiern.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="red-bull-tv-de-new" start="20261201080837 +0100" stop="20261201082403 +0100">
-    <title lang="de">Zeb Powell</title>
-    <desc lang="de">Zeb erzählt seine Geschichte, während er einen Tag in Aspen, Colorado, verbringt und seine ansteckende Energie mit Selema Masekela teilt, der herausfindet, dass Zeb die Dinge gerne anders macht als Andere.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="red-bull-tv-de-new" start="20261201082404 +0100" stop="20261201085440 +0100">
-    <title lang="de">Premier Padel 2025 Deutschland P2 - Highlights</title>
-    <desc lang="de">Padel auf Topniveau in Deutschland: Die Highlights des Premier Padel P2 zeigen schnelle Ballwechsel, enge Duelle und die spektakulärsten Punkte des Turniers.</desc>
-    <category lang="de">Sport</category>
   </programme>
   <programme channel="red-bull-tv-de-new" start="20261201085441 +0100" stop="20261201092447 +0100">
     <title lang="de">Premier Padel 2025 Mailand P1 - Highlights</title>
@@ -44734,12 +44128,6 @@
     <desc lang="de">Finale in der Grünen Hölle: Am Nürburgring fällt die letzte Entscheidung der AvD Drift Championship – mit maximalem Winkel, Reifenrauch und Duellen, bei denen kein Fehler mehr verziehen wird.</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="racer-international" start="20261201070001 +0100" stop="20261201080000 +0100">
-    <title lang="de">2026 Best of GAA Classic Car Auctions</title>
-    <sub-title lang="de">S00 : E11 2026 Best of GAA Classic Car Auctions</sub-title>
-    <desc lang="de">Highlights the top moments, the rarest finds and biggest sales from the GAA Classic Cars Auction.</desc>
-    <category lang="de">Sport</category>
-  </programme>
   <programme channel="racer-international" start="20261201080001 +0100" stop="20261201090000 +0100">
     <title lang="de">2026 Best of GAA Classic Car Auctions</title>
     <sub-title lang="de">S00 : E12 2026 Best of GAA Classic Car Auctions</sub-title>
@@ -45272,12 +44660,6 @@
     <desc lang="de">The GAA Classic Cars Auction features over 700 vehicles at its facility in Greensboro.</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="global-champions-tour-gctv-eng" start="20261201080000 +0100" stop="20261201085959 +0100">
-    <title lang="de">Global Champions Tour</title>
-    <sub-title lang="de"></sub-title>
-    <desc lang="de"></desc>
-    <category lang="de">Sport</category>
-  </programme>
   <programme channel="global-champions-tour-gctv-eng" start="20261201090000 +0100" stop="20261201095959 +0100">
     <title lang="de">Global Champions Tour</title>
     <sub-title lang="de"></sub-title>
@@ -45804,18 +45186,6 @@
     <title lang="de">Global Champions Tour</title>
     <sub-title lang="de"></sub-title>
     <desc lang="de"></desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="world-of-free-sports-de" start="20261201060531 +0100" stop="20261201080525 +0100">
-    <title lang="de">Freeride World Tour 2023 "Live Summary"</title>
-    <sub-title lang="de">S01 : E01 Freeride World Tour 2023 - stop #1 - Baqueira Beret (ESP)</sub-title>
-    <desc lang="de">Die Freeride World Tour 2023 startet im Januar in ihre 16. Saison - wie immer mit den besten Freeridern aus aller Welt! Der erste Stopp der Tour findet in Baqueira Beret statt.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="world-of-free-sports-de" start="20261201080526 +0100" stop="20261201083559 +0100">
-    <title lang="de">WORLD OF FREESPORTS 2017</title>
-    <sub-title lang="de">S01 : E07 Snow Bike Festival 2017 - Gstaad (SUI)</sub-title>
-    <desc lang="de">Das Snow Bike Festival ist Europas "Winterfestival des Snowbikens". Die dritte Ausgabe des innovativen Snowbike-Events vom 19. bis 22. Januar 2017 in Gstaad, Schweiz: 4 Tage spannende Snowbike-Action mit Etappenrennen, Eliminator Nachtrennen, Kinderrennen und Fat Bike &amp; Mountain Bike EXPO mit vielen beliebten Ausstellern! Zum ersten Mal zeichnet der Internationale Radsportverband UCI das Rennen mit einer "Stage Race Class 2"-Akkreditierung aus. Das Snow Bike Festival ist das erste UCI-Rennen auf Schnee überhaupt!</desc>
     <category lang="de">Sport</category>
   </programme>
   <programme channel="world-of-free-sports-de" start="20261201083600 +0100" stop="20261201090558 +0100">
@@ -46595,12 +45965,6 @@
     <desc lang="de">In der heutigen Episode gibt es die volle Dosis Freestyle Snowboarding und Skiing. Junge talentierte Athleten aus der ganzen Welt können bei den World Rookie Finals 2023 ihr Können unter Beweis stellen. Schauen wir uns das mal an!</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="strongman-champions-league-de" start="20261201073223 +0100" stop="20261201083253 +0100">
-    <title lang="de">Strongman Champions League</title>
-    <sub-title lang="de">S06 : E10 SCL Portugal</sub-title>
-    <desc lang="de">Auf dieser Station haben wir einen neuen starken Debütanten: Oleg Sylka aus der Ukraine. Er ist das neue Talent, das gegen die alten Champions wie ZSydrunas Savickas und Brian Shaw und den Stoltman Brother aus dem Vereinigten Königreich antreten wird. Dieses neue Talent Oleg ist ein großartiger Charakter und wir werden ihn in der Folge in Portugal strahlen sehen.</desc>
-    <category lang="de">Sport</category>
-  </programme>
   <programme channel="strongman-champions-league-de" start="20261201083258 +0100" stop="20261201093115 +0100">
     <title lang="de">Strongman Champions League</title>
     <sub-title lang="de">S06 : E11 SCL Callio</sub-title>
@@ -47213,11 +46577,6 @@
     <desc lang="de">Bei den Ski-Alpin Meisterschaften geht es um Alles. Wer holt sich den Titel in der Disziplin Abfahrt?</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="eurovision-sport" start="20261201075001 +0100" stop="20261201082500 +0100">
-    <title lang="de">The Outdoor Sports Ep3</title>
-    <desc lang="de">The Outdoor Sports Show explores the world's best events.</desc>
-    <category lang="de">Sport</category>
-  </programme>
   <programme channel="eurovision-sport" start="20261201082501 +0100" stop="20261201115000 +0100">
     <title lang="de">Zhaoqing | High Diving - Semi-finals and Finals</title>
     <desc lang="de">The competition intensifies in Zhaoqing as divers return for Rounds 3 and 4 of the Women’s 20m and Men’s 27m events at World Aquatics High Diving World Cup Stop 3. With increasing difficulty and pressure, athletes execute their most technical dives as standings tighten heading into the final phase of the competition in China.</desc>
@@ -47496,12 +46855,6 @@
   <programme channel="eurovision-sport" start="20261205000001 +0100" stop="20261205030000 +0100">
     <title lang="de">Beijing | Finals Day 4</title>
     <desc lang="de">Watch the evening finals session of Day 4 at the 2026 World Aquatics Swimming Championships (25m) in Beijing, China. The first medals of the championships are up for grabs as the world's best swimmers compete for the podium.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="world-surf-league" start="20261201073005 +0100" stop="20261201083000 +0100">
-    <title lang="de">UNBOXING THINGS with Koa Smith</title>
-    <sub-title lang="de">S01 : E12 Unboxing Things</sub-title>
-    <desc lang="de">Koa Smith takes a look at all the latest surfing gear.</desc>
     <category lang="de">Sport</category>
   </programme>
   <programme channel="world-surf-league" start="20261201083005 +0100" stop="20261201090000 +0100">
@@ -47929,16 +47282,6 @@
     <desc lang="de">Watch all the best World Surf League longboard tour action live on WSL 24/7</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="just-fishing" start="20261201075913 +0100" stop="20261201082154 +0100">
-    <title lang="de">Big Coast - Rivers Inlet to Port Hardy</title>
-    <desc lang="de">Nach einem schönen Abenteuer in der Duncanby Lodge geht es mit Jes McFarlen und Big Jim Henschke Richtung Süden nach Port Hardy.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="just-fishing" start="20261201082155 +0100" stop="20261201084437 +0100">
-    <title lang="de">Big Coast - Vancouver Winter Springs</title>
-    <desc lang="de">Begleiten Sie Moderator Tim Milne beim Lachsangeln in Vancouver.</desc>
-    <category lang="de">Sport</category>
-  </programme>
   <programme channel="just-fishing" start="20261201084438 +0100" stop="20261201090719 +0100">
     <title lang="de">Big Coast - Bamfield Tuna Shootout</title>
     <desc lang="de">Besuchen Sie das legendäre Bamfield Tuna Shootout auf Vancouver Island und feiern Sie 10 Jahre weißen Thunfisch.</desc>
@@ -48152,11 +47495,6 @@
   <programme channel="just-fishing" start="20261202042500 +0100" stop="20261202045115 +0100">
     <title lang="de">South Seas Spearo - Hardcore Hapuka</title>
     <desc lang="de">Wir kehren nach Fiordland zurück, in der Hoffnung, dass uns das Aufspießen eines Hapuka auf einen Speer noch besser gelingt, aber die Anwesenheit von Blauflossenthunfischen Wapiti-Bullen lenkt uns verlockend von der anstehenden Aufgabe ab!</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="world-poker-tour" start="20261201070001 +0100" stop="20261201080000 +0100">
-    <title lang="de">World Poker Tour</title>
-    <desc lang="de">Five remain in the fight for the title of WPT Five Diamond World Poker Classic Champion.</desc>
     <category lang="de">Sport</category>
   </programme>
   <programme channel="world-poker-tour" start="20261201080001 +0100" stop="20261201090000 +0100">
@@ -48689,12 +48027,6 @@
     <title lang="de">GLORY Kickboxing</title>
     <sub-title lang="de">S10 : E01 GLORY 77 2</sub-title>
     <desc lang="de">6 Champions, 3 Title Fights, 1 Special Night. The main event features a four man heavyweight tournament including Glory heavyweight champion Rico Verhoeven, as well as Hesdy Gerges, Levi Rigters and Tarik Khbabez.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="billiards-tv" start="20261201061954 +0100" stop="20261201081532 +0100">
-    <title lang="de">3-Cushion World Cup Porto 2023</title>
-    <sub-title lang="de">S01 : E13 [3-Cushion World Cup Porto 2023] SF_Sameh SIDHOM v Jeremy BURY</sub-title>
-    <desc lang="de">Watch Semi Final - Sameh SIDHOM (EGY) vs Jeremy BURY (FRA) at the [3-Cushion World Cup Porto 2023] | EN Commentary</desc>
     <category lang="de">Sport</category>
   </programme>
   <programme channel="billiards-tv" start="20261201081537 +0100" stop="20261201095216 +0100">
@@ -50141,11 +49473,6 @@
     <desc lang="de">Rally TV</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme channel="inter-24-7-eng" start="20261201071513 +0100" stop="20261201082239 +0100">
-    <title lang="de">Champions League | Feyenoord - Inter | 2026/2027</title>
-    <desc lang="de">Relive the UEFA Champions League clash between Feyenoord and Inter.</desc>
-    <category lang="de">Sport</category>
-  </programme>
   <programme channel="inter-24-7-eng" start="20261201082240 +0100" stop="20261201093000 +0100">
     <title lang="de">Champions League | Feyenoord - Inter | 2026/2027</title>
     <desc lang="de">Relive the UEFA Champions League clash between Feyenoord and Inter.</desc>
@@ -50639,22 +49966,6 @@
   <programme channel="inter-24-7-eng" start="20261205003001 +0100" stop="20261205013703 +0100">
     <title lang="de">Serie A | Venezia - Inter | 2026/2027</title>
     <desc lang="de">Relive the Serie A match Venezia - Inter of the 2026/2027 season.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="man-city-24-7" start="20261201074030 +0100" stop="20261201080212 +0100">
-    <title lang="de">Inside City</title>
-    <sub-title lang="de">S01 : E516 Signing Special | Antoine Semenyo</sub-title>
-    <desc lang="de">It’s the one you’ve all been waiting for as Inside City follows new signing Antoine Semenyo.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="man-city-24-7" start="20261201080218 +0100" stop="20261201083506 +0100">
-    <title lang="de">New contract: Josko Gvardiol | Erling Haaland | Ruben Dias</title>
-    <desc lang="de">Josko Gvardiol has made it clear how important City’s fans at the Etihad Stadium can be to the team.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="man-city-24-7" start="20261201083511 +0100" stop="20261201085506 +0100">
-    <title lang="de">Enzo Maresca post-match press conference | Arsenal v Man City | Premier League</title>
-    <desc lang="de">Press Conference</desc>
     <category lang="de">Sport</category>
   </programme>
   <programme channel="man-city-24-7" start="20261201085511 +0100" stop="20261201111206 +0100">
@@ -51288,16 +50599,6 @@
   <programme channel="man-city-24-7" start="20261205005742 +0100" stop="20261205013817 +0100">
     <title lang="de">Official Man City Podcast | Erling Haaland</title>
     <desc lang="de">Episode 87 features our Norwegian goal machine, Erling Haaland...</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="fifa-plus-de-new" start="20261201074134 +0100" stop="20261201081430 +0100">
-    <title lang="de">Island | Das Debüt</title>
-    <desc lang="de">Es gibt für alles ein erstes Mal, und die erste WM-Erfahrung einer Nation ist kaum zu vergessen.</desc>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme channel="fifa-plus-de-new" start="20261201081435 +0100" stop="20261201085755 +0100">
-    <title lang="de">The Greatest Game</title>
-    <desc lang="de">Das Halbfinale des FIFA eWorld Cups 2019 gilt als eine der besten Partien aller Zeiten.</desc>
     <category lang="de">Sport</category>
   </programme>
   <programme channel="fifa-plus-de-new" start="20261201085801 +0100" stop="20261201092946 +0100">
@@ -52030,18 +51331,6 @@
     <sub-title lang="de">S199495 : E10 All the goals</sub-title>
     <desc lang="de">Enjoy all the goals by FC Barcelona at season 1994-95</desc>
     <category lang="de">Sport</category>
-  </programme>
-  <programme channel="ladykracher" start="20261201074719 +0100" stop="20261201081358 +0100">
-    <title lang="de">Ladykracher</title>
-    <sub-title lang="de">S04 : E03 Kettenbrief</sub-title>
-    <desc lang="de">E-Mail-Kettenbriefe sollte man nicht einfach löschen. Vielleicht steht irgendwann Bettina Merten vor der Tür – bekannt aus dem Internet und mit einem Koffer mit 100.000 EUR in der Hand. Außerdem: Obdachlose verkaufen Diamanten für 24 Millionen Euro.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="ladykracher" start="20261201081403 +0100" stop="20261201084043 +0100">
-    <title lang="de">Ladykracher</title>
-    <sub-title lang="de">S04 : E04 Tattoo Shop Tochter</sub-title>
-    <desc lang="de">Carmen arbeitet in einem Tattoo-Shop und bleibt immer schön cool. Ob empörte Mütter, die sich über missglückte Piercings für ihre 6jährige Tochter aufregen oder Rocker, die auf dem Rücken ein Uschi-Glas-Tattoo wollen: für Carmen ist der Kunde König!</desc>
-    <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="ladykracher" start="20261201084049 +0100" stop="20261201090730 +0100">
     <title lang="de">Ladykracher</title>
@@ -53163,18 +52452,6 @@
     <title lang="de">Ladykracher</title>
     <sub-title lang="de">S01 : E08 Umoperiert</sub-title>
     <desc lang="de">Eigentlich wollte Anke in ihrer Bank nur jemanden sprechen, der bis drei zählen kann - klingt einfach, aber nicht bei dieser Bank! Christoph Maria Herbst gibt einen schlag- und tatkräftigen Verkehrspolizist...von wegen Freund und Helfer!</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="jukin-fail-army-new" start="20261201075003 +0100" stop="20261201082058 +0100">
-    <title lang="de">FailArmy Jingle Fails</title>
-    <sub-title lang="de">S01 : E01 FailArmy Jingle Fails</sub-title>
-    <desc lang="de">Prepare to chuckle your way through the holiday season with funny Christmas blunders and comedy chaos!</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="jukin-fail-army-new" start="20261201082103 +0100" stop="20261201085158 +0100">
-    <title lang="de">FailArmy Now</title>
-    <sub-title lang="de">S03 : E01 FailArmy Now | A Bushel of Fails</sub-title>
-    <desc lang="de">What do Babies, Rivers and Insects have in common? They're all in this episode of FAILARMY NOW.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="jukin-fail-army-new" start="20261201085203 +0100" stop="20261201092258 +0100">
@@ -54657,12 +53934,6 @@
     <desc lang="de">The competition is ramping up as the girls' favorite risks elimination.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
-  <programme channel="zee-one-deu" start="20261201075013 +0100" stop="20261201083953 +0100">
-    <title lang="de">Tujhse Hai Raabta - Das Band zwischen uns</title>
-    <sub-title lang="de">S01 : E05 Tujhse Hai Raabta - Das Band zwischen uns S1 E5</sub-title>
-    <desc lang="de">Zwei Menschen sind durch ein unsichtbares Band des Schicksals miteinander verbunden. Trotz familiärer Intrigen, Missverständnisse und persönlicher Opfer bleiben ihre Herzen miteinander verknüpft. Die Serie zeigt, wie Vertrauen wächst, Beziehungen sich verändern und wahre Nähe entsteht. Eine bewegende Geschichte über Loyalität, Zugehörigkeit und die Kraft einer tiefen seelischen Verbindung.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
   <programme channel="zee-one-deu" start="20261201083959 +0100" stop="20261201091714 +0100">
     <title lang="de">Tumm Se Tumm Tak - Alles begann und endet mit dir</title>
     <sub-title lang="de">S01 : E289 Alles begann und endet mit dir S1 E289</sub-title>
@@ -55453,18 +54724,6 @@
     <title lang="de">Vasudha</title>
     <sub-title lang="de">S01 : E57 Vasudha: Ihr Weg, Ihr Schicksal S1 E57</sub-title>
     <desc lang="de">Die lebensfrohe und unbeschwerte Vasudha tritt eine Stelle als Haushaltshilfe im Haus der erfolgreichen Unternehmerin Chandrika an. Trotz ihrer unterschiedlichen Weltanschauungen sehnt sie sich nach Chandrikas Anerkennung und Respekt. Wird es Vasudha gelingen, ihren Platz in Chandrikas Welt zu finden und akzeptiert zu werden?</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="people-are-awesome-new" start="20261201074511 +0100" stop="20261201081706 +0100">
-    <title lang="de">Exhibition Awesome</title>
-    <sub-title lang="de">S01 : E01 Exhibition Awesome | Cityscapes</sub-title>
-    <desc lang="de">They're incredibly talented and the big-city is their playground.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="people-are-awesome-new" start="20261201081711 +0100" stop="20261201084806 +0100">
-    <title lang="de">Are You Faster Than Blake Leeper?</title>
-    <sub-title lang="de">S01 : E01 Are You Faster Than Blake Leeper? | Wheelchair Basketball</sub-title>
-    <desc lang="de">Blake teams up with Paralympic champ Matt Scott for wheelchair basketball.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="people-are-awesome-new" start="20261201084811 +0100" stop="20261201091906 +0100">
@@ -56467,12 +55726,6 @@
     <title lang="de">Exhibition Awesome</title>
     <sub-title lang="de">S02 : E11 Exhibition Awesome | Water World, Vol. 2</sub-title>
     <desc lang="de">Embrace the elements, any season, in this water and wintersport episode.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="the-pet-collective-new" start="20261201075719 +0100" stop="20261201082914 +0100">
-    <title lang="de">Animals Unscripted</title>
-    <sub-title lang="de">S05 : E03 Animals Unscripted | Dog Treats</sub-title>
-    <desc lang="de">Feast your eyes these hilarious clips! A treat for them, and a treat for you!</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="the-pet-collective-new" start="20261201082919 +0100" stop="20261201090014 +0100">
@@ -57965,18 +57218,6 @@
     <desc lang="de">Der angehende Olympiaboxer Luca Cardi stirbt während eines Trainingskampfes mit seinem Trainer Luciano Vitri. Dieser wird daraufhin des Totschlags bezichtigt, ist von dem Ereignis aber selbst tief erschüttert. Sein Freund Don Matteo kann sich nicht vorstellen, dass Luciano so hart zugeschlagen haben soll und stellt eigene Ermittlungen an.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="will-grace-deu" start="20261201075610 +0100" stop="20261201082312 +0100">
-    <title lang="de">Will &amp; Grace</title>
-    <sub-title lang="de">S02 : E03 Will &amp; Grace</sub-title>
-    <desc lang="de">Als in einer Zeitung ein Foto von Grace veröffentlicht wird, auf dem sie so aussieht, als wäre sie wesentlich üppiger ausgestattet als sie in Wirklichkeit ist, wird sie am nächsten Tag von ihrem unerwiderten High-School-Schwarm (Gaststar Salvator Xuereb) ausgefragt, aber Karen (Megan Mullally) überzeugt sie, dass es nur an dem Foto liegt.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="will-grace-deu" start="20261201082313 +0100" stop="20261201085327 +0100">
-    <title lang="de">Will &amp; Grace</title>
-    <sub-title lang="de">S02 : E04 Will &amp; Grace</sub-title>
-    <desc lang="de">Grace (Debra Messing), die normalerweise gereizt reagiert, wenn ihre wohlmeinende Mutter (Gaststar Debbie Reynolds) sich mal wieder einmischt, wird eifersüchtig, als ihre Mama anfängt, Will (Eric McCormack) zu verwöhnen.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="will-grace-deu" start="20261201085328 +0100" stop="20261201092131 +0100">
     <title lang="de">Will &amp; Grace</title>
     <sub-title lang="de">S02 : E05 Will &amp; Grace</sub-title>
@@ -59111,18 +58352,6 @@
     <desc lang="de">Als im Fernsehen ein Kuss zwischen zwei schwulen Männern gesendet werden soll, aber nicht gesendet wird, gehen Will (Eric McCormack) und Jack (Sean Hayes) zum Sender und beschweren sich. Dort treffen sie unerwartet auf Al Roker aus der "Today"-Show (der sich als Gaststar selbst spielt).</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="bionic-woman-deu" start="20261201070026 +0100" stop="20261201080022 +0100">
-    <title lang="de">Bionic Woman</title>
-    <sub-title lang="de">S02 : E18 Bionic Woman</sub-title>
-    <desc lang="de">In geheimer Mission gibt sich Jaime als Tutorin eines Prinzen aus.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="bionic-woman-deu" start="20261201080023 +0100" stop="20261201085938 +0100">
-    <title lang="de">Bionic Woman</title>
-    <sub-title lang="de">S02 : E20 Bionic Woman</sub-title>
-    <desc lang="de">Gemeinsam mit einem Kunstfälscher reist Jaime nach Paris, um einen genialen Verbrecher zu stellen.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="bionic-woman-deu" start="20261201085939 +0100" stop="20261201095827 +0100">
     <title lang="de">Bionic Woman</title>
     <sub-title lang="de">S02 : E22 Bionic Woman</sub-title>
@@ -59667,12 +58896,6 @@
     <title lang="de">Bionic Woman</title>
     <sub-title lang="de">S01 : E12 Bionic Woman</sub-title>
     <desc lang="de">Jaime soll einen mehrere Millionen Dollar teuren Decoder an ein geheimes Testcenter liefern. Auf dem Weg dorthin wird sie reingelegt.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="quantum-leap-deu" start="20261201075314 +0100" stop="20261201085054 +0100">
-    <title lang="de">Zurück in die Vergangenheit</title>
-    <sub-title lang="de">S05 : E13 Zurück in die Vergangenheit</sub-title>
-    <desc lang="de">In den 60er Jahren kommt Sam in Kotakt mit dem Feminismus. Als Hausfrau und Mutter kämpft er gegen einen chauvinistischen Ehemann.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="quantum-leap-deu" start="20261201085055 +0100" stop="20261201094541 +0100">
@@ -60238,18 +59461,6 @@
     <sub-title lang="de">S02 : E14 Zurück in die Vergangenheit</sub-title>
     <desc lang="de">Als Indianer findet sich Sam 1970 wieder. Der möchte dafür sorgen, dass sein Vater in Würde sterben kann, muss deshalb aber das Gesetz umgehen.</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="akiba-anime" start="20261201074329 +0100" stop="20261201081133 +0100">
-    <title lang="de">Free!</title>
-    <sub-title lang="de">S01 : E10 Aufgebrachte Herzfrequenz</sub-title>
-    <desc lang="de">Für das bevorstehende Turnier trainiert ihr alter Coach Sasabe den Iwatobi-Schwimmclub. Rei ist unglücklich, da er der einzige ist, der nichts von der gemeinsamen Vergangenheit mit Rin weiß.</desc>
-    <category lang="de">Anime</category>
-  </programme>
-  <programme channel="akiba-anime" start="20261201081134 +0100" stop="20261201083939 +0100">
-    <title lang="de">Free!</title>
-    <sub-title lang="de">S01 : E11 All-Out der Leidenschaft</sub-title>
-    <desc lang="de">Rei weiß jetzt endlich, was sich in der Vergangenheit zwischen den Freunden abgespielt hat. Deswegen macht er sich auf den Weg zur Samezuka-Akademie um mit Rin zu sprechen.</desc>
-    <category lang="de">Anime</category>
   </programme>
   <programme channel="akiba-anime" start="20261201083940 +0100" stop="20261201090759 +0100">
     <title lang="de">Free!</title>
@@ -61379,18 +60590,6 @@
     <desc lang="de">Waver entdeckt, dass die Mackenzies, bei denen er untergekommen ist, begriffen haben, dass er nicht ihr echter Enkel ist. In Casters Versteck verhöhrt Kirei in der Zwischenzeit Irisviel.</desc>
     <category lang="de">Anime</category>
   </programme>
-  <programme channel="saving-hope" start="20261201071002 +0100" stop="20261201080011 +0100">
-    <title lang="de">Saving Hope</title>
-    <sub-title lang="de">S01 : E14 S3 F14 – Platztausch</sub-title>
-    <desc lang="de">Alex und Maggie haben es mit einer schwierigen Patientin zu tun. Sie möchte ihr Baby nicht in die Hände von Dr. Sydney geben. Unterdessen erwartet Joel den Besuch seines Vaters. Als er eintrifft, wird Joel das Gefühl nicht los, dass er ihm etwas verheimlicht. Charlie weist den Geist eines jungen Mannes zurück in seinen Körper.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="saving-hope" start="20261201080016 +0100" stop="20261201085025 +0100">
-    <title lang="de">Saving Hope</title>
-    <sub-title lang="de">S01 : E15 S3 F15 – Eine Frage des Blickwinkels</sub-title>
-    <desc lang="de">Alex, Maggie und Rian stecken mitten in den Prüfungsvorbereitungen im Fach Chirurgie. Plötzlich taucht Alex’ ehemaliger Englischlehrer im Hope Zion Krankenhaus auf. Er leidet an einer mysteriösen Krankheit, die Alex Kopfzerbrechen bereitet. Charlie übt sich in Geduld, als ihm eine nervöse Patientin eine Liste präsentiert.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="saving-hope" start="20261201085030 +0100" stop="20261201094039 +0100">
     <title lang="de">Saving Hope</title>
     <sub-title lang="de">S01 : E16 S3 F16 – Ein simpler Plan</sub-title>
@@ -62030,18 +61229,6 @@
     <title lang="de">Saving Hope</title>
     <sub-title lang="de">S01 : E02 S5 F2 – Midlife Crisis</sub-title>
     <desc lang="de">Alex und Maggie entdecken, dass einer der Überlebenden eines Autounfalls, den sie behandeln, Brustkrebs hat und für ihre Krebsstudie zu gebrauchen ist. In der Zwischenzeit hat Dana die Entschlossenheit, sich erneut zu testen, als Dawn sie zur Behandlung eines verstümmelten Motorradfahrers drängt und Charlie operiert wird, bevor sein Arm vollständig geheilt ist.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="zee-tv" start="20261201073005 +0100" stop="20261201080000 +0100">
-    <title lang="de">Du bist in meinem Herzen</title>
-    <sub-title lang="de">S01 : E167 Du bist in meinem Herzen</sub-title>
-    <desc lang="de">Vrinda heiratet ihren Traummann Sanjay, in der Hoffnung, ihm Glück zu bringen. Doch Sanjay liebt Divya. Als stille Unterstützerin opfert Vrinda ihr eigenes Glück und vertraut geduldig auf ihr Schicksal.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="zee-tv" start="20261201080005 +0100" stop="20261201083000 +0100">
-    <title lang="de">Shubh Shagun Shehnaiyan</title>
-    <sub-title lang="de">S01 : E01 Shubh Shagun Shehnaiyan</sub-title>
-    <desc lang="de">While a Lucknow mother tries to get her four daughters married, strong-willed Amulya protects her family's pride - sparking instant drama when she meets rich businessman Vedant, who hates marriage.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="zee-tv" start="20261201083005 +0100" stop="20261201090000 +0100">
@@ -62730,21 +61917,6 @@
     <desc lang="de">Von ihrem Mann verstoßen, weil sie keinen Sohn zur Welt gebracht hat, erzieht die entschlossene Ganga ihre drei Töchter vor der Kulisse von Varanasi. Trotz Ungerechtigkeit und harten Lebensumständen werden ihre Erfolge Gangas größter Triumph.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="amc-stories" start="20261201074114 +0100" stop="20261201080350 +0100">
-    <title lang="de">The Spoils of Babylon, Season 1, Episode 05, Zeitalter des Bastards</title>
-    <desc lang="de">Die Weltpremiere von The Spoils of Babylon stellt den absoluten Höhepunkt der Fernsehgeschichte dar. Eric Jonrosh, der legendäre Autor, präsentiert dem Publikum eine mitreißende Chronik der provokativen und fesselnden Abenteuer der Familie Morehouse. Die verbotene Liebe zwischen Devon und Cynthia wird für Cynthia unerträglich; bei einem Besuch bei Devon konfrontiert Cynthia Dixie Melonworth; Cynthias Sohn Winston übernimmt das Familienunternehmen.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="amc-stories" start="20261201080351 +0100" stop="20261201082627 +0100">
-    <title lang="de">The Spoils of Babylon, Season 1, Episode 06, Süßer die Glocken</title>
-    <desc lang="de">Die Weltpremiere von The Spoils of Babylon stellt den absoluten Höhepunkt der Fernsehgeschichte dar. Eric Jonrosh, der legendäre Autor, präsentiert dem Publikum eine mitreißende Chronik der provokativen und fesselnden Abenteuer der Familie Morehouse. Winston macht vor nichts halt, um die Familie zu zerstören: bei einer Weihnachtsfeier treffen Cynthia, Devon, Winston und der Schah von Iran aufeinander.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="amc-stories" start="20261201082628 +0100" stop="20261201084937 +0100">
-    <title lang="de">Brockmire, Season 1, Episode 01, Rally Cap</title>
-    <desc lang="de">Nachdem der berühmte MLB-Kommentator Jim Brockmire seine Frau mit dem Nachbarn im Bett erwischt hat, hat er live auf Sendung einen epischen Nervenzusammenbruch, der seine Karriere beendet. Ein Jahrzehnt später beschließt er, seine Karriere wieder aufzunehmen und Spiele der Minor League in einer unbekannten Kleinstadt im Rust Belt zu kommentieren. Jim Brockmire ist zurück. Jahre nach seinem gewaltigen Zusammenbruch wird der Sportmoderator Brockmire beauftragt, Spiele für ein Team in der unteren Liga zu kommentieren.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="amc-stories" start="20261201084938 +0100" stop="20261201091112 +0100">
     <title lang="de">Brockmire, Season 1, Episode 02, Glückssträhne</title>
     <desc lang="de">Nachdem der berühmte MLB-Kommentator Jim Brockmire seine Frau mit dem Nachbarn im Bett erwischt hat, hat er live auf Sendung einen epischen Nervenzusammenbruch, der seine Karriere beendet. Ein Jahrzehnt später beschließt er, seine Karriere wieder aufzunehmen und Spiele der Minor League in einer unbekannten Kleinstadt im Rust Belt zu kommentieren. Jim und Jules haben in der Nacht, bevor die Frackers ein Spiel gewinnen, Sex. Sie versuchen, die Glückssträhne auf und neben dem Spielfeld aufrechtzuerhalten.</desc>
@@ -62919,18 +62091,6 @@
     <title lang="de">The Son, Season 1, Episode 08, Honigjagd</title>
     <desc lang="de">Diese mitreißende Familiensaga umspannt drei Generationen einer der reichsten Familien in Texas und den Wandel von Eli McCullough (Pierce Brosnan), der an der wilden Grenze alles verliert. 1849 ist Prairie Flower hin- und hergerissen zwischen Liebe und Pflicht. Im Jahr 1915 nähert sich Pete Maria an, während Eli Phineas in ein gefährliches Geheimnis einweiht.</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="top-serien" start="20261201074153 +0100" stop="20261201080835 +0100">
-    <title lang="de">Sonic X</title>
-    <sub-title lang="de">S01 : E02 Neue Freunde</sub-title>
-    <desc lang="de">Sonic X landet er in der anderen Galaxy in einem Swimmingpool, aus dem ihn ein kleiner Junge namens Chris rettet. Chris ist es auch, der Sonic erklärt, dass er sich nun auf der Erde befindet. Gemeinsam mit seinem Opa will Chris alles tun, um Sonic zu helfen. Das bedeutet, dass sie zunächst Sonics Freunde Cream und Cheese aus der Militärbasis befreien müssen.</desc>
-    <category lang="de">Filme</category>
-  </programme>
-  <programme channel="top-serien" start="20261201080836 +0100" stop="20261201083442 +0100">
-    <title lang="de">Sonic X</title>
-    <sub-title lang="de">S01 : E03 Angriff auf die Stadt</sub-title>
-    <desc lang="de">Dr. Eggman will mittels des Roboters E-023 die Weltherrschaft an sich reißen. E-023 greift die Stadt an und trampelt in der Hauptstadt alles nieder, was sich ihm in den Weg stellt. Die Polizei ist machtlos, nur Sonic kann noch helfen.</desc>
-    <category lang="de">Filme</category>
   </programme>
   <programme channel="top-serien" start="20261201083443 +0100" stop="20261201090125 +0100">
     <title lang="de">Sonic X</title>
@@ -63699,18 +62859,6 @@
     <sub-title lang="de">S05 : E10 Das Attentat</sub-title>
     <desc lang="de">Martin wird vom Dienst suspendiert und versucht  auf eigene Faust Ivo auszuschalten.</desc>
     <category lang="de">Filme</category>
-  </programme>
-  <programme channel="stromberg" start="20261201074733 +0100" stop="20261201082035 +0100">
-    <title lang="de">Stromberg</title>
-    <sub-title lang="de">S05 : E08 Jonas</sub-title>
-    <desc lang="de">Azubi Jonas leidet unter Prüfungsangst, und um Jennifer davon zu überzeugen, dass er fürsorglicher ist, als sie denkt, beschließt Stromberg, Jonas bei den Vorbereitungen für die Zwischenprüfung zu helfen, natürlich auf seine ganz eigene väterliche Art ... Ulf gerät nach seiner Abmahnung zunehmend unter Druck, den er an die anderen weitergibt. Ernie hat endgültig genug vom Mobbing und holt den Pfarrer seiner Gemeinde in die CAPITOL. Er soll wieder Frieden und Solidarität ins Büro bringen ... (P) Unterstützt durch Produktplatzierung</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="stromberg" start="20261201082040 +0100" stop="20261201085310 +0100">
-    <title lang="de">Stromberg</title>
-    <sub-title lang="de">S05 : E09 Der Rodach-Bonus</sub-title>
-    <desc lang="de">Stromberg versucht Jennifer von seinen Vaterqualitäten zu überzeugen. Er ist bereit Verantwortung zu übernehmen. Stromberg beweist das, indem er bei Personalchef Nübel einen Fehler, den Ulf begangen hat, auf seine Kappe nimmt. Allerdings ahnt Stromberg nicht, was das für Konsequenzen hat. Parallel versucht Ernie, nach seiner Blamage beim Pfarrer, doch wieder in der Gemeinde Fuß zu fassen ... (P) Unterstützt durch Produktplatzierung</desc>
-    <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="stromberg" start="20261201085316 +0100" stop="20261201092553 +0100">
     <title lang="de">Stromberg</title>
@@ -64630,10 +63778,6 @@
     <desc lang="de">Es ist ein ungeschriebenes Gesetz: Bernd Stromberg tritt mit Anlauf in jedes verfügbare Fettnäpfchen! Um an einen überdachten Parkplatz ranzukommen, ist Stromberg jedes Mittel recht! Eiskalt besticht er den schwer asthmakranken Kollegen mit einer feinen Zigarre...</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
-  <programme channel="herzfrequenz" start="20261201074916 +0100" stop="20261201083255 +0100">
-    <title lang="de">Der Landarzt - Gefährdet</title>
-    <desc lang="de">Florian Jantzen muss von Dr. Jan Bergmann verarztet werden.</desc>
-  </programme>
   <programme channel="herzfrequenz" start="20261201083256 +0100" stop="20261201091635 +0100">
     <title lang="de">Der Landarzt - Eine schwere Geburt</title>
     <desc lang="de">Landarzt Dr. Jan Bergmann ist weiterhin beruflich stark eingespannt.</desc>
@@ -64749,18 +63893,6 @@
   <programme channel="herzfrequenz" start="20261202045405 +0100" stop="20261202045535 +0100">
     <title lang="de">Der Landarzt - Pflücke den Tag</title>
     <desc lang="de">Das Glück ist ins Landarzthaus zurückgekehrt: Jan und seine Freundin Maren haben ihre schwere Krise überwunden und wieder zueinander gefunden.</desc>
-  </programme>
-  <programme channel="telenovela-zdf" start="20261201071632 +0100" stop="20261201080534 +0100">
-    <title lang="de">Bianca - Wege zum Glück</title>
-    <sub-title lang="de">S15 : E08 Bianca - Wege zum Glück - Folge 218</sub-title>
-    <desc lang="de">Bianca macht sich Sorgen, weil sie fühlt, dass Eddie versucht, sich selbst über seine Trauer hinweg zu täuschen. Heiko kann seine Wut immer noch kaum zügeln.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="telenovela-zdf" start="20261201080535 +0100" stop="20261201085413 +0100">
-    <title lang="de">Bianca - Wege zum Glück</title>
-    <sub-title lang="de">S15 : E09 Bianca - Wege zum Glück - Folge 219</sub-title>
-    <desc lang="de">Bianca weiß trotz ihrer tiefen Gefühle für Eddie, dass sie und Oliver füreinander bestimmt sind. Oliver versucht Heiko zu besänftigen ...</desc>
-    <category lang="de">Serien</category>
   </programme>
   <programme channel="telenovela-zdf" start="20261201085414 +0100" stop="20261201094235 +0100">
     <title lang="de">Bianca - Wege zum Glück</title>
@@ -65412,12 +64544,6 @@
     <title lang="de">Alisa - Folge deinem Herzen</title>
     <sub-title lang="de">S12 : E15 Alisa - Folge deinem Herzen - Folge 180</sub-title>
     <desc lang="de">Alisa muss sich eingestehen, dass die überraschende Begegnung mit Gabi auf Olivers Einstandsempfang irritierend für sie war.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="merhaba-arabische-de" start="20261201073920 +0100" stop="20261201082159 +0100">
-    <title lang="de">Al Ragoul Al Ennab</title>
-    <sub-title lang="de">S01 : E15 Al Ragoul Al Ennab S1 E15</sub-title>
-    <desc lang="de">Bayram will Faten mit Abnoudi verkuppeln. Salma wird Sareehs Assistentin.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="merhaba-arabische-de" start="20261201082200 +0100" stop="20261201090643 +0100">
@@ -66356,11 +65482,6 @@
     <desc lang="de">Als der geizige, alte Bauunternehmer Girolamo Cascio überfahren wird, glaubt man zunächst an einen Unfall. Doch dessen Buchhalter, Ciccio Monaco, macht Commissario Montalbano darauf aufmerksam, dass daran etwas nicht stimmen kann. Und Richter Scognamiglio weist darauf hin, dass es einen Zusammenhang mit dem Pennisi-Fall geben könnte, in dem mann den verurteilten gerade nach 20 Jahren Haft entlassen hat …</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="cop-stories-schnell-ermittelt" start="20261201074850 +0100" stop="20261201083432 +0100">
-    <title lang="de">Schnell Ermittelt - Marco Gentile</title>
-    <desc lang="de">Angelika kauft einen Maserati für einen Euro - ein Geschenk des verstorbenen Ehemanns der Verkäuferin an dessen Geliebte. Franitschek entdeckt Blutspuren, einen Zahn und falsche Papiere. Der vermeintliche Traumwagen entpuppt sich als gefährlicher Fund.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="cop-stories-schnell-ermittelt" start="20261201083433 +0100" stop="20261201092033 +0100">
     <title lang="de">Schnell Ermittelt - Angelika Zuehner</title>
     <desc lang="de">Bei der Hochzeitsprobe ihrer Tochter verlässt Angelika wütend die Kirche. Als sie zurückkehrt, ist alles anders: Sie arbeitet wieder bei der Polizei, ist ledig, kinderlos und heißt Zulehner. Ein schlechter Scherz oder ein Filmriss?</desc>
@@ -66524,12 +65645,6 @@
   <programme channel="cop-stories-schnell-ermittelt" start="20261202075702 +0100" stop="20261202084139 +0100">
     <title lang="de">Schnell Ermittelt - Sonja Horvath</title>
     <desc lang="de">Patientin Sonja Horvath stirbt auf dem OP-Tisch von Schönheitschirurg Meister, der zahlreiche Affären mit Patientinnen hatte. Schnell vermutet Mord - und fragt sich, ob eine der Frauen zuschlug und welches Motiv dahinter steckt.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="filmrise-profiling-paris-deu" start="20261201070205 +0100" stop="20261201080507 +0100">
-    <title lang="de">Profiling Paris</title>
-    <sub-title lang="de">S09 : E03 Profiling Paris</sub-title>
-    <desc lang="de">Die 35-jährige Margot Flaundre wird vermisst. Adéle und Rocher gehen dem Fall nach und treffen auf Margots paranoide Tante, die ihnen wirre Geschichten über einen Fluch erzählt...</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="filmrise-profiling-paris-deu" start="20261201080508 +0100" stop="20261201090607 +0100">
@@ -67040,18 +66155,6 @@
     <title lang="de">Profiling Paris</title>
     <sub-title lang="de">S02 : E04 Profiling Paris</sub-title>
     <desc lang="de">Im Krematorium wird die Leiche einer Frau gefunden, die nicht für eine Einäscherung vorgesehen war. Anhand der Zähne wird sie schnell als Sandrine Dewit identifiziert.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="mr-bean-live-action" start="20261201073231 +0100" stop="20261201080146 +0100">
-    <title lang="de">Mr Bean</title>
-    <sub-title lang="de">S01 : E01 Mr Bean</sub-title>
-    <desc lang="de">Mr Bean rushes to his exam only to find out he's studied the wrong subject.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="mr-bean-live-action" start="20261201080147 +0100" stop="20261201083259 +0100">
-    <title lang="de">Mr Bean</title>
-    <sub-title lang="de">S01 : E02 The Return of Mr Bean</sub-title>
-    <desc lang="de">Mr Bean wants to give a busker some money until he realises he has no change.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="mr-bean-live-action" start="20261201083300 +0100" stop="20261201090146 +0100">
@@ -68115,24 +67218,6 @@
     <sub-title lang="de">S01 : E02 The Return of Mr Bean</sub-title>
     <desc lang="de">Mr Bean wants to give a busker some money until he realises he has no change.</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="yu-gi-oh-new-de" start="20261201074153 +0100" stop="20261201080724 +0100">
-    <title lang="de">Yu-Gi-Oh!</title>
-    <sub-title lang="de">S05 : E46 Das Geheimnis der Millenniumsgegenstände - Teil 1</sub-title>
-    <desc lang="de">Obwohl der Pharao seine ägyptischen Götterkarten einsetzt, gelingt es ihm nicht, Zorc zu besiegen. Seto und Kaiba stellen sich einem Duell gegen Zorc.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="yu-gi-oh-new-de" start="20261201080725 +0100" stop="20261201083259 +0100">
-    <title lang="de">Yu-Gi-Oh!</title>
-    <sub-title lang="de">S05 : E47 Das Geheimnis der Millenniumsgegenstände - Teil 2</sub-title>
-    <desc lang="de">Auch mit der Unterstützung des Pharao, sind Seto und Kaiba nicht in der Lage Zorc zu besiegen. Lediglich Yugi hat als einziger noch die Möglichkeit.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="yu-gi-oh-new-de" start="20261201083300 +0100" stop="20261201085839 +0100">
-    <title lang="de">Yu-Gi-Oh!</title>
-    <sub-title lang="de">S05 : E48 Der Pharaoh lebt</sub-title>
-    <desc lang="de">Gemeinsam konnten die Freunde Bakura sowie Zorc besiegen. Es ist die Zeit gekommen für einen letzten großen Kampf zwischen Yugi und Pharao Atem.</desc>
-    <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="yu-gi-oh-new-de" start="20261201085840 +0100" stop="20261201092427 +0100">
     <title lang="de">Yu-Gi-Oh!</title>
@@ -69358,18 +68443,6 @@
     <desc lang="de">Die Legende der ägyptischen Götterkarte Bakura befindet sich noch immer im Koma. Nachdem Shadi die Raufbolde Tristan und Duke davor bewahrt haben, vom Luftschiff zu stürzen, berichtet er Yugi von seiner Reise mit Pegasus zu den drei steinernen ägyptischen Götterfiguren.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
-  <programme channel="palatin-naruto-de" start="20261201075216 +0100" stop="20261201082014 +0100">
-    <title lang="de">Boruto</title>
-    <sub-title lang="de">S04 : E182 Ao</sub-title>
-    <desc lang="de">Sarada, Mitsuki und Boruto werden beauftragt, den Transport einer wertvollen Ware nach Ryutan zu begleiten. Bei Boruto hält sich die Begeisterung über diese Anordnung in Grenzen – schließlich ist auch sein verhasster Professor Katasuke mit von der Partie. Auf ihrer Reise treffen sie auf den ehemaligen Shinobi Ao, welcher den vieren gegenüber jedoch nicht mit offenen Karten spielt.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="palatin-naruto-de" start="20261201082015 +0100" stop="20261201084814 +0100">
-    <title lang="de">Boruto</title>
-    <sub-title lang="de">S04 : E183 Die Hand</sub-title>
-    <desc lang="de">Wider Erwarten ist Narutos Auftrag mit der Abgabe seiner Prothese nicht erledigt. So müssen sich Mitsuki, Sarada und Boruto nun auch aktiv an den Forschungen zur Ninja-Werkzeugtechnik beteiligen, womit sich Boruto nur bedingt anfreunden kann. Unterdessen werden Karas Mitglieder von der Nachricht eines weiteren Verräters in Aufregung versetzt.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="palatin-naruto-de" start="20261201084815 +0100" stop="20261201091615 +0100">
     <title lang="de">Boruto</title>
     <sub-title lang="de">S04 : E184 Marionetten</sub-title>
@@ -70564,12 +69637,6 @@
     <desc lang="de">Naruto wurde von Jigen in eine andere Dimension entführt. Bevor Naruto und die anderen diesen Schock verarbeiten können, werden sie von Shikamaru und seinen Leuten umzingelt. Da Shikamaru Kawaki misstraut, errichtet er eine Barriere um das Haus der Uzumakis, um den Verdächtigen vorerst festzuhalten.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="bbc-top-gear-de" start="20261201073716 +0100" stop="20261201082722 +0100">
-    <title lang="de">Top Gear</title>
-    <sub-title lang="de">S06 : E04 Folge 4</sub-title>
-    <desc lang="de">Die Jungs überlassen ihren Müttern die Aufgabe, eine Reihe neuer Kleinwagen zu testen.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
   <programme channel="bbc-top-gear-de" start="20261201082723 +0100" stop="20261201092720 +0100">
     <title lang="de">Top Gear</title>
     <sub-title lang="de">S07 : E03 Folge 3</sub-title>
@@ -71109,12 +70176,6 @@
     <sub-title lang="de">S05 : E02 Folge 2</sub-title>
     <desc lang="de">Richard testet den neuen Ford Focus auf der Straße. Pink-Floyd-Schlagzeuger Nick Mason leiht Jeremy seinen neuen Ferrari F60 Enzo. Außerdem zu Gast: Popstar und ehemaliges Spice Girl Geri Halliwell.</desc>
     <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="rakuten-viki-new" start="20261201063727 +0100" stop="20261201080109 +0100">
-    <title lang="de">Check in Hanyang</title>
-    <sub-title lang="de">S01 : E09 Check in Hanyang</sub-title>
-    <desc lang="de">Deok Su's plan succeeds and receives the approval of Yongcheonru's owner, while Seol Mae Hwa is in distress.</desc>
-    <category lang="de">Serien</category>
   </programme>
   <programme channel="rakuten-viki-new" start="20261201080114 +0100" stop="20261201092213 +0100">
     <title lang="de">Check in Hanyang</title>
@@ -71980,12 +71041,6 @@
     <desc lang="de">Die Wahrheit wird bald ans Licht kommen und alles für immer verändern.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="filmrise-highway-to-heaven-de" start="20261201075845 +0100" stop="20261201085728 +0100">
-    <title lang="de">Highway to Heaven</title>
-    <sub-title lang="de">S02 : E16 Highway to Heaven</sub-title>
-    <desc lang="de">Jonathan muss seiner eigenen Witwe helfen, ihre Liebe zum Leben wiederzuerlangen.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="filmrise-highway-to-heaven-de" start="20261201085729 +0100" stop="20261201095942 +0100">
     <title lang="de">Highway to Heaven</title>
     <sub-title lang="de">S02 : E17 Highway to Heaven</sub-title>
@@ -72518,12 +71573,6 @@
     <title lang="de">Highway to Heaven</title>
     <sub-title lang="de">S01 : E23 Highway to Heaven</sub-title>
     <desc lang="de">Jonathan inspiriert einen jungen Mann, dem Großvater zu helfen, der kürzlich in einem Pflegeheim untergebracht wurde.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="ard-plus-lindenstrasse" start="20261201075446 +0100" stop="20261201082806 +0100">
-    <title lang="de">Lindenstraße - Staffel 23</title>
-    <sub-title lang="de">S23 : E32 Lindenstraße - S23 E32 - Schwindel</sub-title>
-    <desc lang="de">„Die taucht hier einfach so auf und macht tierischen Zoff!“, echauffiert sich Irina über die plötzliche Rückkehr ihrer Mutter. Urszula hat vorübergehend bei Tanja Unterschlupf gefunden.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="ard-plus-lindenstrasse" start="20261201082811 +0100" stop="20261201090129 +0100">
@@ -73485,18 +72534,6 @@
     <sub-title lang="de">S26 : E08 Lindenstraße - S26 E08 - Der Baum nadelt</sub-title>
     <desc lang="de">Von wegen friedliche Weihnachtszeit: Zwischen Iffi und Tanja ist ein heftiger Streit entbrannt. Hintergrund: Nach ihrer Hochzeit wollen Iffi und Klaus zusammenziehen.</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="pastewka" start="20261201075635 +0100" stop="20261201082941 +0100">
-    <title lang="de">Pastewka</title>
-    <sub-title lang="de">S09 : E10 Licht am Horizont</sub-title>
-    <desc lang="de">Die endlosen Nachdrehs zehren an Bastians Nerven, doch er hält eisern durch, denn er will sich gegenüber Katja Woywood keine Blöße geben. Auch seiner Familie gegenüber hat er kein schlechtes Gewissen. Doch dann ruft Hagen an und hat schlimme Nachrichten.</desc>
-    <category lang="de">Unterhaltung</category>
-  </programme>
-  <programme channel="pastewka" start="20261201082947 +0100" stop="20261201085902 +0100">
-    <title lang="de">Pastewka</title>
-    <sub-title lang="de">S10 : E01 Das Ticket</sub-title>
-    <desc lang="de">Nach seiner Rückkehr aus Afrika ist Bastian ein völlig neuer Mensch. Doch als Anne ihm von ihrem Wunsch erzählt, wirft dieser Bastian wider Erwarten aus der Bahn…</desc>
-    <category lang="de">Unterhaltung</category>
   </programme>
   <programme channel="pastewka" start="20261201085907 +0100" stop="20261201092827 +0100">
     <title lang="de">Pastewka</title>
@@ -74564,12 +73601,6 @@
     <desc lang="de">Vier Jahre sind vergangen, und die Welt hat sich verändert. Nur Bastian nicht. Er steckt immer noch in der Serie „Frier“ fest und muss den Klischee-Schwulen mit Hals spielen. Frustriert beschließt Bastian aus der Erfolgs-Serie auszusteigen.</desc>
     <category lang="de">Unterhaltung</category>
   </programme>
-  <programme channel="sony-one-thriller-tv-de" start="20261201071756 +0100" stop="20261201081022 +0100">
-    <title lang="de">Sacrifice</title>
-    <sub-title lang="de">S1:E9 Sacrifice (EN-IT)</sub-title>
-    <desc lang="de">Das Chirurgie-Team zeigt sich beeindruckt von einem charmanten neuen Arzt – bis dessen wahrer Charakter zu Tage tritt. Dr. Glassman (Richard Schiff) hat das Gefühl, er müsse Shaun in seinem Privatleben stärker unterstützen und schlägt ihm vor, einen Therapeuten zu besuchen. Doch Shaun will seinem Mentor beweisen, dass er es alleine schafft.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="sony-one-thriller-tv-de" start="20261201081023 +0100" stop="20261201090249 +0100">
     <title lang="de">Islands Part One</title>
     <sub-title lang="de">S1:E10 Islands Part One (EN-IT)</sub-title>
@@ -75130,24 +74161,6 @@
     <title lang="de">Teen Angels</title>
     <sub-title lang="de">S3:E64 Teen Angels</sub-title>
     <desc lang="de">Kris gibt sich als Studentin aus, während Kelly und Sabrina undercover als Lehrerinnen versuchen, einen Mord an einer schicken Mädchenschule aufzuklären. Sie finden eine Schülerin mit Drogenbezug und einen verdächtigen Wartungstechniker.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="sony-one-comedy-tv-de" start="20261201073156 +0100" stop="20261201080019 +0100">
-    <title lang="de">Whose Room Is It Anyway?</title>
-    <sub-title lang="de">S1:E6 Whose Room Is It Anyway?</sub-title>
-    <desc lang="de">Steve and Marcy wollen an ihrem Haus anbauen.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="sony-one-comedy-tv-de" start="20261201080020 +0100" stop="20261201082842 +0100">
-    <title lang="de">Al Loses His Cherry</title>
-    <sub-title lang="de">S1:E7 Al Loses His Cherry</sub-title>
-    <desc lang="de">Peggy will unbedingt mit Al zur Hochzeit ihrer Cousine, doch er verbringt den Abend mit einem alleinstehenden Arbeitskollegen.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="sony-one-comedy-tv-de" start="20261201082843 +0100" stop="20261201085707 +0100">
-    <title lang="de">Peggy Sue Got Work</title>
-    <sub-title lang="de">S1:E8 Peggy Sue Got Work</sub-title>
-    <desc lang="de">Marcy überzeugt Peggy, sich einen Job zu suchen.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="sony-one-comedy-tv-de" start="20261201085708 +0100" stop="20261201092532 +0100">
@@ -76281,18 +75294,6 @@
     <desc lang="de">Ein einstündiges Seinfeld-Spezial blickt auf die ersten hundert Folgen zurück.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="andromeda-deu" start="20261201071521 +0100" stop="20261201080315 +0100">
-    <title lang="de">Andromeda</title>
-    <sub-title lang="de">S03 : E19 Die Hochstaplerin</sub-title>
-    <desc lang="de">Nach 300 Jahren unfreiwilligen Kälteschlafes wird Captain Dylan Hunt, Commander des Raumschiffes Andromeda, mit einer ihm völlig fremden Welt konfrontiert: Die Vereinigung der Planeten, in deren Auftrag er unterwegs war, existiert nicht mehr. Statt dessen herrscht Krieg und Chaos. Captain Dylan Hunt und eine bunt zusammengewürfelte Raumschiffcrew setzen alles daran, wieder Ordnung zu schaffen und die galaxisweite Kooperation der Planeten zu erneuern - ein äußerst gefährliches Unternehmen!</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="andromeda-deu" start="20261201080320 +0100" stop="20261201085113 +0100">
-    <title lang="de">Andromeda</title>
-    <sub-title lang="de">S03 : E20 Der Patriarch</sub-title>
-    <desc lang="de">Nach 300 Jahren unfreiwilligen Kälteschlafes wird Captain Dylan Hunt, Commander des Raumschiffes Andromeda, mit einer ihm völlig fremden Welt konfrontiert: Die Vereinigung der Planeten, in deren Auftrag er unterwegs war, existiert nicht mehr. Statt dessen herrscht Krieg und Chaos. Captain Dylan Hunt und eine bunt zusammengewürfelte Raumschiffcrew setzen alles daran, wieder Ordnung zu schaffen und die galaxisweite Kooperation der Planeten zu erneuern - ein äußerst gefährliches Unternehmen!</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="andromeda-deu" start="20261201085119 +0100" stop="20261201093913 +0100">
     <title lang="de">Andromeda</title>
     <sub-title lang="de">S03 : E21 Der Verräter</sub-title>
@@ -76957,16 +75958,6 @@
     <title lang="de">Andromeda</title>
     <sub-title lang="de">S04 : E09 Genie und Wahnsinn</sub-title>
     <desc lang="de">Nach 300 Jahren unfreiwilligen Kälteschlafes wird Captain Dylan Hunt, Commander des Raumschiffes Andromeda, mit einer ihm völlig fremden Welt konfrontiert: Die Vereinigung der Planeten, in deren Auftrag er unterwegs war, existiert nicht mehr. Statt dessen herrscht Krieg und Chaos. Captain Dylan Hunt und eine bunt zusammengewürfelte Raumschiffcrew setzen alles daran, wieder Ordnung zu schaffen und die galaxisweite Kooperation der Planeten zu erneuern - ein äußerst gefährliches Unternehmen!</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="sony-one-faves-de" start="20261201075556 +0100" stop="20261201082609 +0100">
-    <title lang="de">Get me to Mecca On Time</title>
-    <desc lang="de">Roger liest in seinem Horoskop, dass eine attraktive Brünette in sein Leben treten wird. Tony glaubt nicht an den Unsinn. Wenig später zaubert sich Jeannie in das Büro der beiden und bekommt Rogers Zeitung in die Hände. Sie liest das Horoskop - und da fällt ihr ein, dass an diesem Tag jeder Geist mit seinem Meister nach Mekka pilgern muss, um die heiligen Worte zu sprechen. Tony verweigert die Reise. Doch dann stellt ihm Roger plötzlich die atemberaubende Brünette Diana vor.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="sony-one-faves-de" start="20261201082610 +0100" stop="20261201085635 +0100">
-    <title lang="de">The Richest Astronaut In The Whole Wide World</title>
-    <desc lang="de">Roger entdeckt das Geheimnis von Jeannies Existenz, als er zufällig die Flasche öffnet. Als er erfährt, dass Tony nie von Jeannies Fähigkeiten, ihm jeden Wunsch zu erfüllen, Gebrauch gemacht hat, wundert sich Roger. Mit einem Trick lockt er Jeannie in die Flasche zurück und nimmt sie mit. Wenig später muss sich Tony über seinen Freund und Kollegen sehr wundern, denn dieser erreicht Dinge, die unmöglich schienen. Tony ahnt schon bald, dass Jeannies Zauberkräfte dahinterstecken.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="sony-one-faves-de" start="20261201085636 +0100" stop="20261201092658 +0100">
@@ -77931,12 +76922,6 @@
     <desc lang="de">Als Tonys alte Nachbarschaftsfreundin Mrs. Rossini plötzlich die Verantwortung für den Fischladen der Familie auferlegt bekommt, springt Tony ein und führt den Laden für sie.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="abschnitt-40-rakuten-tv" start="20261201071004 +0100" stop="20261201085447 +0100">
-    <title lang="de">Abschnitt 40</title>
-    <sub-title lang="de">S1:E0 Pilot</sub-title>
-    <desc lang="de">Eine Polizeidienststelle in Berlin, mittendrin im harten, schnellen, multikulturellem Kreislauf der Millionenstadt. Jede Minute ein Überfall, ein Drogendelikt, eine Schlägerei – jede Minute ein neuer Einsatz.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="abschnitt-40-rakuten-tv" start="20261201085448 +0100" stop="20261201094751 +0100">
     <title lang="de">Abschnitt 40</title>
     <sub-title lang="de">S1:E1 Durchgedreht</sub-title>
@@ -78535,12 +77520,6 @@
     <title lang="de">Abschnitt 40</title>
     <sub-title lang="de">S3:E8 Zechanschlussraub</sub-title>
     <desc lang="de">Während eines Polizeieinsatzes verliebt sich Ulf in Julia. Es stellt sich heraus, dass Julia verdächtigt wird, eine seit längerem gesuchte Zechanschlussräuberin zu sein.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="21-jump-street-rakuten-tv" start="20261201073420 +0100" stop="20261201082505 +0100">
-    <title lang="de">21 Jump Street</title>
-    <sub-title lang="de">S4:E18 Die Beach Boys</sub-title>
-    <desc lang="de">Fuller hat Probleme, seine eigenen Leute bei der Stange zu halten. Denn alle brauchen mal eine Pause.</desc>
     <category lang="de">Serien</category>
   </programme>
   <programme channel="21-jump-street-rakuten-tv" start="20261201082506 +0100" stop="20261201091501 +0100">
@@ -79173,12 +78152,6 @@
     <desc lang="de">Penhall bekommt eine Strafe: Er muss in einem anderen Revier ermitteln, in dem die Mafia dominiert.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="crime-rakuten-tv" start="20261201074125 +0100" stop="20261201083830 +0100">
-    <title lang="de">Inspector Foyle</title>
-    <sub-title lang="de">S1:E1 Die Deutsche, Teil 1</sub-title>
-    <desc lang="de">In einer Zeit, in der deutsche Staatsangehörige in britischen Lagern interniert werden, wird die schöne deutsche Ehefrau des örtlichen Richters von den Einheimischen mit Argwohn betrachtet.</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="crime-rakuten-tv" start="20261201083831 +0100" stop="20261201092743 +0100">
     <title lang="de">Die Wahrheit über den Fall Harry Quebert</title>
     <sub-title lang="de">S1:E1 How Does Your Garden Grow?</sub-title>
@@ -79749,11 +78722,6 @@
     <desc lang="de">Eine Leiche wird vor einer Kirche gefunden. Sie führt in eine Welt voller Sex, Drogen und Halloween-Streiche.</desc>
     <category lang="de">Serien</category>
   </programme>
-  <programme channel="merhaba-turkische-filme-deu" start="20261201060608 +0100" stop="20261201080312 +0100">
-    <title lang="de">Kedi Özledi</title>
-    <desc lang="de">Ein Paar kämpft mit Hilfe einer Katze um seine Beziehung.</desc>
-    <category lang="de">Filme</category>
-  </programme>
   <programme channel="merhaba-turkische-filme-deu" start="20261201080313 +0100" stop="20261201100716 +0100">
     <title lang="de">Babam ve Oğlum</title>
     <desc lang="de">Ein Vater und sein Sohn stellen sich Familie, Vergangenheit und Verlust.</desc>
@@ -79886,11 +78854,6 @@
   <programme channel="merhaba-turkische-filme-deu" start="20261203052227 +0100" stop="20261203071615 +0100">
     <title lang="de">Mazlum Kuzey</title>
     <desc lang="de">Zwei Freunde scheitern am schnellen Geld und stehen vor einer schweren Entscheidung.</desc>
-    <category lang="de">Filme</category>
-  </programme>
-  <programme channel="moviedome" start="20261201063429 +0100" stop="20261201082546 +0100">
-    <title lang="de">Cobbler - Der Schuhmagier</title>
-    <desc lang="de">Als Max Simkin (Adam Sandler) eines Tages entdeckt, dass die alte Leder-Nähmaschine in seinem Keller magische Kräfte besitzt, öffnet sich das Tor in eine neue Welt für den Schuhmacher. Er kann von nun an in die Identität jedes Kunden schlüpfen, dessen Schuhe er mit der alten Maschine repariert hat. Was für ein Abenteuer! Der stille, zurückgezogene Mann zieht erstmal los und probiert sich aus. Doch bald dämmert ihm, dass die neue magische Freiheit nicht ganz ungefährlich ist und auch ein gutes Stück Verantwortung bedeutet. Ist doch einer seiner Kunden Gangster Leon Ludlow (Method Man), dessen Schuhe Max wie angegossen passen.</desc>
     <category lang="de">Filme</category>
   </programme>
   <programme channel="moviedome" start="20261201082547 +0100" stop="20261201100116 +0100">
@@ -80172,18 +79135,6 @@
     <title lang="de">Fanny und Alexander</title>
     <desc lang="de">Für die Geschwister Fanny und Alexander ist das Leben in der wohlhabenden, lebensfrohen Familie Ekdahl ein einziges Fest aus Fantasie, Theater und Geborgenheit. Ihr Vater Oscar leitet das familieneigene Theater, und in den großzügigen Räumen der Großmutter Helena herrschen Wärme, Humor und künstlerische Freiheit. Doch als Oscar plötzlich stirbt, zerbricht diese heile Welt. Ihre Mutter Emilie sucht Halt beim streng religiösen Bischof Edvard Vergérus – und heiratet ihn. Mit dem Umzug in dessen düsteres, asketisches Haus beginnt für Fanny und Alexander ein Leben voller Angst und Unterdrückung. Der Bischof bestimmt jedes Detail, lässt kaum Nähe zu und straft unerbittlich, besonders Alexander,...</desc>
     <category lang="de">Filme</category>
-  </programme>
-  <programme channel="top-sci-fi-de" start="20261201075151 +0100" stop="20261201082203 +0100">
-    <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
-    <sub-title lang="de">S05 : E238 Die Wanzenjagd</sub-title>
-    <desc lang="de">Der Technoanführer Mega will, dass Amber als Präsidentin der Stadt zu seinem Sprachrohr wird. Ihr werden von den Bewohnern der Stadt nach wie vor viele Sympathien entgegen gebracht. Dies will Mega für seine Zwecke nutzen. Als sie sich weigern will, diese Rolle für ihn zu spielen, wird er mehr als deutlich! Was soll, was kann sie tun? Doch damit nicht genug: Jack hat bemerkt, dass Mega die Mall mit Abhörwanzen und Kameras bestückt hat. Er entwickelt ein spezielles Suchgerät, welches ihm bei der Suche nach dem elektronischen Ungeziefer helfen soll und macht sich auf Wanzenjagd.</desc>
-    <category lang="de">Serien</category>
-  </programme>
-  <programme channel="top-sci-fi-de" start="20261201082204 +0100" stop="20261201085223 +0100">
-    <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
-    <sub-title lang="de">S05 : E239 Ungeziefer</sub-title>
-    <desc lang="de">Nach einer schlaflosen Nacht sieht Amber keinen anderen Weg und erklärt sich dazu bereit mit Mega zu kooperieren. Jay ist außer sich, als er erfährt, wie Mega sich diese Zustimmung gesichert hat. Jack ist recht erfolgreich bei seiner Jagd nach den elektronischen Wanzen, die Mega in der Mall verteilt hat. Lediglich eine Abhöreinrichtung ist noch nicht entfernt und auf Ellies Anregung hin belassen sie diese auch an ihrem Platz, damit sie Mega mit gezielten Informationen in die Irre führen können. Auch Gel hat mitbekommen, dass Jack auf „Ungezieferjagd“ ist. Doch leider hat sie nicht verstanden, dass es sich dabei um elektronisches Ungeziefer handelt.</desc>
-    <category lang="de">Serien</category>
   </programme>
   <programme channel="top-sci-fi-de" start="20261201085224 +0100" stop="20261201092243 +0100">
     <title lang="de">The Tribe - Eine Welt ohne Erwachsene</title>
@@ -80924,10 +79875,6 @@
     <sub-title lang="de">S01 : E08 Es beginnt</sub-title>
     <desc lang="de">Die Freunde versuchen Noras Transformation zur Königin zu stoppen - ein gefährliches Spiel. Die Ringers versammeln sich bereits, um der Vereinigung von Drohne und Königin beizuwohnen.</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="artflix-new" start="20261201063836 +0100" stop="20261201081559 +0100">
-    <title lang="de">Gefährliches Erbe</title>
-    <desc lang="de">Der Engländer Bruce Campbell (Dirk Bogarde) übernimmt das kanadische Land seines Großvaters, sieht sich aber mit verschiedenen Herausforderungen konfrontiert: verärgerte Einheimische, ein skrupelloser Bauunternehmer, ein neuer Staudamm und seine eigene schlechte Gesundheit.</desc>
   </programme>
   <programme channel="artflix-new" start="20261201081600 +0100" stop="20261201094524 +0100">
     <title lang="de">Ursus im Tal der Löwen</title>
@@ -82187,11 +81134,6 @@
     <desc lang="de">Auf einem verlassenen Parkplatz geht ein Mann plötzlich in Flammen auf, auf der verkohlten Leiche lassen sich seltsame Bissspuren finden. Ein paar Tage später stirbt wieder eine Person unter rätselhaften Umständen: Offensichtlich wurde das Opfer von einem Wolf zerfleischt!</desc>
     <category lang="de">Filme</category>
   </programme>
-  <programme channel="ddr-tv" start="20261201075741 +0100" stop="20261201085422 +0100">
-    <title lang="de">Bereitschaft Dr. Federau Folge 2 - Geisterrufer</title>
-    <desc lang="de">Verärgert stellen die Mitarbeiter der "Schnellen Medizinischen Hilfe" fest, dass sie ein anonymer Anrufer immer wieder umsonst in entlegene Winkel des Einsatzbezirkes ausrücken lässt. Nur die Disponentin Carola ahnt, wer hier sein makabres Spiel mit ihnen treibt. Sie wird von ihrem Lebensgefährten Werner Kreuzkamp unter Druck gesetzt, der mit einer Sturzverletzung betrunken im Krankenwagen randaliert hat und jetzt den beträchtlichen Schaden an medizinischem Gerät und dem Fahrzeug ersetzen soll. Er will Carola zwingen, die Rechnung verschwinden zu lassen...</desc>
-    <category lang="de">Serien</category>
-  </programme>
   <programme channel="ddr-tv" start="20261201085423 +0100" stop="20261201101230 +0100">
     <title lang="de">Polizeiruf 110 S19E02 - Das Treibhaus</title>
     <desc lang="de">Hans Mutosch hat alle Kraft und Zeit in den Bau seines Hauses investiert. Nur das Treibhaus für Heike, der Tochter seiner Frau aus erster Ehe, ist noch nicht fertig. Seine Frau Elke verreist, wie immer allein. Das Treibhaus wird inzwischen fertig, doch Elke kehrt nicht heim. Am Urlaubsort ist sie nie angekommen. Hans wendet sich nun an die Polizei. Ist ein Unfall geschehen oder ist Elke Mutosch aus der Ehe ausgebrochen? Ist ein anderer Mann im Spiel oder liegt ein Verbrechen vor?</desc>
@@ -82271,16 +81213,6 @@
     <title lang="de">Polizeiruf 110 S05E05 - Eine fast perfekte Sache</title>
     <desc lang="de">Zwei junge Männer und ein Mädchen haben sich auf Wohnungseinbrüche spezialisiert. Die besondere Kaltblütigkeit, mit der sie ihre Verbrechen ausführen, beunruhigt die Bevölkerung und erfordert wieder einmal eine schnelle Tataufklärung durch die Kriminalpolizei...</desc>
     <category lang="de">Serien</category>
-  </programme>
-  <programme channel="defa-tv" start="20261201074320 +0100" stop="20261201080640 +0100">
-    <title lang="de">DDR-Magazin 1978/12: Der Ostseebezirk Rostock</title>
-    <desc lang="de">Die ehemalige DDR war in 15 Bezirke aufgeteilt. Einer von ihnen war der Ostseebezirk Rostock, mit der gleichnamigen Bezirkshauptstadt. Der Film des DDR-Magazins von 1978 stellt diesen besonderen Bezirk vor, mit seinen Städten, den Menschen und der wunderschönen Natur, die bis heute für Einheimische wie für Touristen eine ganz besondere Faszination hat. Der filmische Streifzug führt von Rostock, Wismar, Stralsund und Greifswald bis hin zu den herrlichen Ostseeinseln. Auch wenn die DDR als Land heute verschwunden ist, es bleiben die Menschen, Städte und die Natur.</desc>
-    <category lang="de">Filme</category>
-  </programme>
-  <programme channel="defa-tv" start="20261201080645 +0100" stop="20261201082901 +0100">
-    <title lang="de">DDR-Magazin 1977/07 - Volkskunst im Erzgebirge</title>
-    <desc lang="de">Der Film führt in die beliebte Urlaubs- und Wintersportregion, welche ihren Namen den reichen Erzvorkommen zu verdanken hat. Besonders durch den Bergbau erfuhr das Erzgebirge einen frühen wirtschaftlichen Aufschwung. Es entstand eine große handwerkliche Tradition, welche bis heute gepflegt wird. Dazu gehören vor allem das Schnitzen und das Klöppeln. Durch letzteres entstanden vor gut 500 Jahren die noch heute berühmten Spitzenstoffe. Die Schnitzereien des Erzgebirges, mit ihren christlichen und weihnachtlichen Motiven, werden in aller Welt geschätzt und geliebt. Neben einem Streifzug durch das Museum für Bergmännische Schnitzkunst in Schneeberg, kommen im Film auch Menschen zu Wort, die zu diesen handwerklichen Traditionen eine ganz eigene, sehr liebevolle Beziehung besitzen.</desc>
-    <category lang="de">Filme</category>
   </programme>
   <programme channel="defa-tv" start="20261201082907 +0100" stop="20261201102138 +0100">
     <title lang="de">Letztes Jahr Titanic</title>
@@ -82670,11 +81602,6 @@
   <programme channel="defa-tv" start="20261204231047 +0100" stop="20261205011233 +0100">
     <title lang="de">Die Spur des Falken</title>
     <desc lang="de">Nordamerika 1875/76: Nach einem Goldfund in den Black Hills, einem Vorgebirge der Rocky Mountains, ziehen viele gierige Goldgräber, Abenteurer und Bodenspekulanten in das Gebiet, das den Dakota-Indianern gehört. Vor allem der Weiße Bludgeon versucht die ansässigen Indianer mit allen Mitteln zu vertreiben und scheut sogar vor einem bewaffneten Überfall nicht zurück, bei dem er mit seinen Männern das Indianerdorf niederbrennt. In der Goldgräberstadt entbrennt eine grausame Schlacht, in der Häuptling Weitspähender Falke den Bodenspekulanten Bludgeon in einem dramatischen Showdown tötet. Heraneilende Soldaten verhindern in letzter Minute die Niederlage der Weißen.</desc>
-    <category lang="de">Filme</category>
-  </programme>
-  <programme channel="mytime-movie-network-german" start="20261201064508 +0100" stop="20261201083042 +0100">
-    <title lang="de">Die Besessenheit eines Freundes</title>
-    <desc lang="de">Nach dem Tod von Megans Verlobtem folgt Lloyd ihr, um ihre Liebe zu gewinnen, doch ihr neuer Freund stört.</desc>
     <category lang="de">Filme</category>
   </programme>
   <programme channel="mytime-movie-network-german" start="20261201083043 +0100" stop="20261201101510 +0100">
