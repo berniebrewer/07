@@ -2,7 +2,7 @@ name: Build EPG
 
 on:
   schedule:
-    - cron: '03 */3 * * *'
+    - cron: '23 * * * *'
   push:
   workflow_dispatch:
   pull_request:
